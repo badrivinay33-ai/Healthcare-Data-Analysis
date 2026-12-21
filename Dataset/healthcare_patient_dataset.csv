@@ -1,0 +1,1001 @@
+Patient_ID,Patient_Name,Age,Gender,Department,Doctor,Admission_Date,Discharge_Date,Diagnosis,Treatment_Cost,Waiting_Time_Minutes,Admission_Status
+P0001,Patient_0001,21,Male,ENT,Dr. Gupta,15-12-2025,26-12-2025,Migraine,5448.76,92,Discharged
+P0002,Patient_0002,22,Male,General Medicine,Dr. Patel,10-04-2025,18-04-2025,Ear Infection,41705.91,42,Discharged
+P0003,Patient_0003,76,Female,Neurology,Dr. Iyer,11-07-2025,23-07-2025,Viral Fever,21881.28,53,Discharged
+P0004,Patient_0004,60,Female,Orthopedics,Dr. Reddy,28-02-2025,10-03-2025,Asthma,4985.02,55,Discharged
+P0005,Patient_0005,3,Male,Pediatrics,Dr. Kumar,24-02-2025,28-02-2025,Skin Allergy,8940.94,171,Discharged
+P0006,Patient_0006,9,Female,Neurology,Dr. Khan,30-03-2025,11-04-2025,Diabetes,34369.53,115,Discharged
+P0007,Patient_0007,36,Female,Pediatrics,Dr. Das,21-09-2025,,Fracture,15929.7,138,Admitted
+P0008,Patient_0008,63,Female,Dermatology,Dr. Thomas,16-04-2025,20-04-2025,Fracture,47005.2,18,Discharged
+P0009,Patient_0009,62,Female,ENT,Dr. Bose,31-10-2025,08-11-2025,Ear Infection,37492.35,115,Discharged
+P0010,Patient_0010,60,Female,General Medicine,Dr. Singh,07-10-2025,,Hypertension,15165.54,49,Admitted
+P0011,Patient_0011,1,Female,Cardiology,Dr. Mehta,11-12-2025,18-12-2025,Ear Infection,1196.95,85,Discharged
+P0012,Patient_0012,41,Female,Orthopedics,Dr. Reddy,16-10-2025,27-10-2025,Hypertension,31353.26,166,Discharged
+P0013,Patient_0013,88,Male,Cardiology,Dr. Rao,17-02-2025,24-02-2025,Fracture,32059.09,39,Discharged
+P0014,Patient_0014,3,Male,Cardiology,Dr. Rao,15-08-2025,,Diabetes,12181.25,146,Admitted
+P0015,Patient_0015,90,Female,ENT,Dr. Gupta,10-10-2025,19-10-2025,Viral Fever,10485.1,100,Discharged
+P0016,Patient_0016,4,Female,ENT,Dr. Bose,29-08-2025,02-09-2025,Skin Allergy,30418.66,147,Discharged
+P0017,Patient_0017,71,Male,Orthopedics,Dr. Reddy,29-01-2025,,Asthma,44083.16,174,Admitted
+P0018,Patient_0018,28,Female,General Medicine,Dr. Patel,03-03-2025,12-03-2025,Fracture,21117.24,79,Discharged
+P0019,Patient_0019,1,Male,Neurology,Dr. Khan,14-12-2025,23-12-2025,Asthma,525.76,7,Discharged
+P0020,Patient_0020,62,Male,ENT,Dr. Bose,17-07-2025,25-07-2025,Migraine,13835.91,156,Discharged
+P0021,Patient_0021,88,Male,ENT,Dr. Gupta,11-11-2025,17-11-2025,Hypertension,3712.17,56,Discharged
+P0022,Patient_0022,56,Male,Pediatrics,Dr. Kumar,22-10-2025,24-10-2025,Hypertension,48842.44,58,Discharged
+P0023,Patient_0023,2,Male,ENT,Dr. Gupta,12-08-2025,13-08-2025,Diabetes,49289.7,164,Discharged
+P0024,Patient_0024,17,Male,ENT,Dr. Gupta,20-11-2025,27-11-2025,Ear Infection,23779.88,102,Discharged
+P0025,Patient_0025,59,Female,Dermatology,Dr. Thomas,28-08-2025,29-08-2025,Viral Fever,42988.76,168,Discharged
+P0026,Patient_0026,20,Female,Orthopedics,Dr. Reddy,12-12-2025,15-12-2025,Fracture,47055.9,172,Discharged
+P0027,Patient_0027,57,Male,ENT,Dr. Gupta,04-12-2025,12-12-2025,Skin Allergy,27301.67,46,Discharged
+P0028,Patient_0028,60,Male,Orthopedics,Dr. Shah,20-09-2025,02-10-2025,Hypertension,5108.59,144,Discharged
+P0029,Patient_0029,19,Female,General Medicine,Dr. Patel,06-02-2025,17-02-2025,Migraine,42888.05,58,Discharged
+P0030,Patient_0030,36,Female,Cardiology,Dr. Mehta,26-04-2025,,Fracture,29243.99,116,Admitted
+P0031,Patient_0031,82,Female,Dermatology,Dr. Thomas,09-04-2025,18-04-2025,Migraine,32772.08,173,Discharged
+P0032,Patient_0032,21,Female,Pediatrics,Dr. Das,10-06-2025,14-06-2025,Ear Infection,32656.83,139,Discharged
+P0033,Patient_0033,59,Male,Orthopedics,Dr. Shah,08-05-2025,09-05-2025,Skin Allergy,12897.86,162,Discharged
+P0034,Patient_0034,8,Male,Dermatology,Dr. Nair,18-08-2025,31-08-2025,Diabetes,17828.88,101,Discharged
+P0035,Patient_0035,64,Male,Pediatrics,Dr. Das,13-11-2025,16-11-2025,Hypertension,49730.25,162,Discharged
+P0036,Patient_0036,37,Female,General Medicine,Dr. Singh,15-02-2025,,Hypertension,27861.87,99,Admitted
+P0037,Patient_0037,85,Female,Orthopedics,Dr. Reddy,07-07-2025,08-07-2025,Hypertension,16187.64,132,Discharged
+P0038,Patient_0038,58,Male,Neurology,Dr. Iyer,08-10-2025,,Asthma,5310.24,36,Admitted
+P0039,Patient_0039,27,Female,ENT,Dr. Gupta,08-12-2025,15-12-2025,Diabetes,37168.05,165,Discharged
+P0040,Patient_0040,42,Male,Cardiology,Dr. Mehta,26-10-2025,01-11-2025,Migraine,13182.24,156,Discharged
+P0041,Patient_0041,36,Male,General Medicine,Dr. Patel,12-11-2025,22-11-2025,Hypertension,4011.58,148,Discharged
+P0042,Patient_0042,32,Male,Dermatology,Dr. Nair,23-05-2025,04-06-2025,Asthma,16743.56,67,Discharged
+P0043,Patient_0043,86,Male,Dermatology,Dr. Thomas,05-05-2025,11-05-2025,Diabetes,41218.73,58,Discharged
+P0044,Patient_0044,60,Female,Orthopedics,Dr. Shah,11-04-2025,12-04-2025,Viral Fever,23134.63,10,Discharged
+P0045,Patient_0045,52,Female,General Medicine,Dr. Singh,16-12-2025,19-12-2025,Diabetes,26056.87,162,Discharged
+P0046,Patient_0046,58,Male,Orthopedics,Dr. Shah,25-05-2025,02-06-2025,Viral Fever,9624.52,66,Discharged
+P0047,Patient_0047,1,Female,ENT,Dr. Gupta,07-05-2025,16-05-2025,Hypertension,22396.44,100,Discharged
+P0048,Patient_0048,1,Female,Dermatology,Dr. Nair,28-04-2025,07-05-2025,Skin Allergy,33027.01,73,Discharged
+P0049,Patient_0049,26,Female,Dermatology,Dr. Nair,15-12-2025,22-12-2025,Viral Fever,6448.15,33,Discharged
+P0050,Patient_0050,62,Female,Dermatology,Dr. Nair,08-08-2025,13-08-2025,Fracture,1349.47,180,Discharged
+P0051,Patient_0051,23,Female,General Medicine,Dr. Patel,08-02-2025,12-02-2025,Asthma,31937.14,38,Discharged
+P0052,Patient_0052,58,Female,Pediatrics,Dr. Kumar,11-08-2025,21-08-2025,Ear Infection,33105.33,8,Discharged
+P0053,Patient_0053,32,Male,ENT,Dr. Gupta,15-09-2025,16-09-2025,Ear Infection,34019.83,167,Discharged
+P0054,Patient_0054,43,Male,Pediatrics,Dr. Das,02-02-2025,03-02-2025,Migraine,41111.13,172,Discharged
+P0055,Patient_0055,12,Male,Neurology,Dr. Iyer,12-02-2025,24-02-2025,Diabetes,2428.68,39,Discharged
+P0056,Patient_0056,26,Female,ENT,Dr. Gupta,03-12-2025,13-12-2025,Asthma,40816.19,109,Discharged
+P0057,Patient_0057,75,Male,ENT,Dr. Gupta,15-07-2025,25-07-2025,Fracture,21188.33,168,Discharged
+P0058,Patient_0058,49,Male,Neurology,Dr. Iyer,23-12-2025,01-01-2026,Fracture,18914.9,100,Discharged
+P0059,Patient_0059,55,Male,ENT,Dr. Bose,09-07-2025,14-07-2025,Hypertension,12292.69,34,Discharged
+P0060,Patient_0060,86,Male,Cardiology,Dr. Rao,03-03-2025,07-03-2025,Migraine,19765.48,144,Discharged
+P0061,Patient_0061,71,Female,General Medicine,Dr. Patel,21-08-2025,24-08-2025,Skin Allergy,47555.05,87,Discharged
+P0062,Patient_0062,12,Male,Neurology,Dr. Iyer,24-05-2025,29-05-2025,Migraine,11030.03,57,Discharged
+P0063,Patient_0063,53,Female,ENT,Dr. Gupta,24-05-2025,02-06-2025,Skin Allergy,49798.6,126,Discharged
+P0064,Patient_0064,75,Female,General Medicine,Dr. Singh,12-06-2025,19-06-2025,Fracture,34557.49,149,Discharged
+P0065,Patient_0065,40,Female,General Medicine,Dr. Singh,18-08-2025,25-08-2025,Diabetes,44648.9,9,Discharged
+P0066,Patient_0066,65,Female,General Medicine,Dr. Patel,14-06-2025,,Hypertension,47388.8,49,Admitted
+P0067,Patient_0067,19,Male,Pediatrics,Dr. Das,19-10-2025,25-10-2025,Asthma,35401.68,94,Discharged
+P0068,Patient_0068,13,Female,Orthopedics,Dr. Shah,08-02-2025,22-02-2025,Asthma,3287.01,65,Discharged
+P0069,Patient_0069,77,Female,ENT,Dr. Gupta,27-12-2025,03-01-2026,Hypertension,19056.09,117,Discharged
+P0070,Patient_0070,6,Female,Cardiology,Dr. Mehta,08-11-2025,09-11-2025,Viral Fever,48509,65,Discharged
+P0071,Patient_0071,36,Male,ENT,Dr. Bose,29-05-2025,,Fracture,4234.01,51,Admitted
+P0072,Patient_0072,1,Male,Cardiology,Dr. Mehta,01-11-2025,15-11-2025,Asthma,19517.99,16,Discharged
+P0073,Patient_0073,24,Female,Neurology,Dr. Khan,12-08-2025,20-08-2025,Ear Infection,8899.16,168,Discharged
+P0074,Patient_0074,28,Female,Neurology,Dr. Khan,16-05-2025,26-05-2025,Hypertension,13367.52,159,Discharged
+P0075,Patient_0075,84,Male,Dermatology,Dr. Thomas,25-05-2025,03-06-2025,Ear Infection,8549.54,50,Discharged
+P0076,Patient_0076,69,Male,Orthopedics,Dr. Reddy,10-09-2025,,Diabetes,4596.05,34,Admitted
+P0077,Patient_0077,33,Female,Neurology,Dr. Khan,08-09-2025,21-09-2025,Diabetes,49370.17,15,Discharged
+P0078,Patient_0078,27,Male,General Medicine,Dr. Singh,09-10-2025,,Hypertension,23700.31,103,Admitted
+P0079,Patient_0079,69,Male,ENT,Dr. Bose,07-11-2025,13-11-2025,Asthma,45701.7,27,Discharged
+P0080,Patient_0080,83,Male,General Medicine,Dr. Singh,22-02-2025,27-02-2025,Asthma,10649.74,5,Discharged
+P0081,Patient_0081,65,Male,Orthopedics,Dr. Shah,22-06-2025,05-07-2025,Ear Infection,2821.38,99,Discharged
+P0082,Patient_0082,3,Male,ENT,Dr. Gupta,03-06-2025,13-06-2025,Fracture,40911.09,137,Discharged
+P0083,Patient_0083,47,Male,Dermatology,Dr. Nair,10-08-2025,21-08-2025,Viral Fever,31205.32,70,Discharged
+P0084,Patient_0084,38,Female,Orthopedics,Dr. Shah,13-04-2025,19-04-2025,Diabetes,19916.08,95,Discharged
+P0085,Patient_0085,88,Male,Orthopedics,Dr. Shah,04-11-2025,13-11-2025,Asthma,31293.29,55,Discharged
+P0086,Patient_0086,56,Male,Cardiology,Dr. Mehta,13-05-2025,26-05-2025,Hypertension,13283.1,73,Discharged
+P0087,Patient_0087,43,Female,Neurology,Dr. Khan,19-09-2025,24-09-2025,Migraine,27094.54,155,Discharged
+P0088,Patient_0088,8,Female,ENT,Dr. Gupta,02-12-2025,13-12-2025,Fracture,17610.53,100,Discharged
+P0089,Patient_0089,61,Female,Orthopedics,Dr. Reddy,04-06-2025,,Migraine,41178.64,96,Admitted
+P0090,Patient_0090,1,Male,Neurology,Dr. Khan,13-11-2025,19-11-2025,Fracture,10713.52,38,Discharged
+P0091,Patient_0091,73,Female,Cardiology,Dr. Rao,19-03-2025,29-03-2025,Skin Allergy,31581.07,60,Discharged
+P0092,Patient_0092,36,Male,Dermatology,Dr. Thomas,17-04-2025,30-04-2025,Hypertension,30065.27,51,Discharged
+P0093,Patient_0093,28,Male,ENT,Dr. Gupta,25-02-2025,03-03-2025,Ear Infection,36165.55,158,Discharged
+P0094,Patient_0094,3,Male,Dermatology,Dr. Nair,06-07-2025,14-07-2025,Asthma,37606,22,Discharged
+P0095,Patient_0095,64,Male,Neurology,Dr. Khan,21-10-2025,24-10-2025,Viral Fever,9523.05,43,Discharged
+P0096,Patient_0096,44,Male,Cardiology,Dr. Rao,30-09-2025,07-10-2025,Viral Fever,29882.83,72,Discharged
+P0097,Patient_0097,86,Female,Neurology,Dr. Khan,08-03-2025,17-03-2025,Ear Infection,29533.5,87,Discharged
+P0098,Patient_0098,64,Female,Neurology,Dr. Khan,11-04-2025,,Ear Infection,25163.26,125,Admitted
+P0099,Patient_0099,4,Female,Cardiology,Dr. Rao,30-05-2025,04-06-2025,Asthma,14612.21,99,Discharged
+P0100,Patient_0100,31,Female,ENT,Dr. Bose,17-05-2025,24-05-2025,Fracture,49864.15,10,Discharged
+P0101,Patient_0101,6,Female,Neurology,Dr. Khan,08-08-2025,19-08-2025,Asthma,8958.94,66,Discharged
+P0102,Patient_0102,51,Male,Cardiology,Dr. Mehta,13-07-2025,24-07-2025,Viral Fever,9758.67,122,Discharged
+P0103,Patient_0103,12,Male,Pediatrics,Dr. Kumar,02-10-2025,06-10-2025,Diabetes,38505.09,42,Discharged
+P0104,Patient_0104,3,Male,General Medicine,Dr. Patel,19-05-2025,23-05-2025,Diabetes,22986.26,9,Discharged
+P0105,Patient_0105,40,Female,ENT,Dr. Gupta,18-05-2025,30-05-2025,Hypertension,7371.83,77,Discharged
+P0106,Patient_0106,38,Male,Cardiology,Dr. Rao,22-09-2025,03-10-2025,Asthma,5781.61,73,Discharged
+P0107,Patient_0107,75,Male,Dermatology,Dr. Thomas,24-08-2025,26-08-2025,Fracture,19271.81,5,Discharged
+P0108,Patient_0108,14,Female,Dermatology,Dr. Thomas,01-03-2025,14-03-2025,Migraine,8631.16,9,Discharged
+P0109,Patient_0109,89,Male,Orthopedics,Dr. Shah,19-03-2025,,Hypertension,34307.61,76,Admitted
+P0110,Patient_0110,38,Male,ENT,Dr. Bose,14-04-2025,,Skin Allergy,25384.66,157,Admitted
+P0111,Patient_0111,53,Female,Cardiology,Dr. Mehta,13-08-2025,20-08-2025,Migraine,27371.04,138,Discharged
+P0112,Patient_0112,15,Male,Orthopedics,Dr. Reddy,28-06-2025,06-07-2025,Hypertension,26906.32,159,Discharged
+P0113,Patient_0113,27,Male,Pediatrics,Dr. Kumar,06-06-2025,12-06-2025,Asthma,10624.96,70,Discharged
+P0114,Patient_0114,38,Male,Neurology,Dr. Khan,05-01-2025,16-01-2025,Skin Allergy,42399.39,19,Discharged
+P0115,Patient_0115,68,Female,General Medicine,Dr. Singh,16-05-2025,21-05-2025,Diabetes,1104.05,119,Discharged
+P0116,Patient_0116,69,Female,Orthopedics,Dr. Reddy,19-10-2025,29-10-2025,Asthma,45468.3,42,Discharged
+P0117,Patient_0117,46,Male,Dermatology,Dr. Thomas,19-07-2025,26-07-2025,Diabetes,29518.38,115,Discharged
+P0118,Patient_0118,68,Male,Pediatrics,Dr. Das,20-06-2025,02-07-2025,Viral Fever,35508.31,110,Discharged
+P0119,Patient_0119,51,Male,Cardiology,Dr. Mehta,02-04-2025,12-04-2025,Ear Infection,42101.76,15,Discharged
+P0120,Patient_0120,90,Female,ENT,Dr. Gupta,14-09-2025,28-09-2025,Asthma,41955.79,5,Discharged
+P0121,Patient_0121,21,Male,ENT,Dr. Bose,24-02-2025,27-02-2025,Viral Fever,17092.26,61,Discharged
+P0122,Patient_0122,25,Female,General Medicine,Dr. Singh,03-06-2025,12-06-2025,Asthma,17644.13,166,Discharged
+P0123,Patient_0123,51,Female,Orthopedics,Dr. Shah,17-01-2025,28-01-2025,Hypertension,25169.2,92,Discharged
+P0124,Patient_0124,22,Female,Cardiology,Dr. Mehta,26-06-2025,09-07-2025,Diabetes,33345.1,85,Discharged
+P0125,Patient_0125,86,Female,Pediatrics,Dr. Kumar,27-12-2025,28-12-2025,Viral Fever,9630.91,75,Discharged
+P0126,Patient_0126,51,Male,Cardiology,Dr. Mehta,12-08-2025,25-08-2025,Migraine,17794.66,162,Discharged
+P0127,Patient_0127,16,Female,General Medicine,Dr. Singh,01-11-2025,14-11-2025,Diabetes,15055.21,119,Discharged
+P0128,Patient_0128,38,Male,ENT,Dr. Bose,13-07-2025,19-07-2025,Fracture,9505.44,161,Discharged
+P0129,Patient_0129,74,Male,ENT,Dr. Gupta,25-12-2025,28-12-2025,Diabetes,20732.34,91,Discharged
+P0130,Patient_0130,8,Male,ENT,Dr. Bose,15-10-2025,17-10-2025,Skin Allergy,13067.48,76,Discharged
+P0131,Patient_0131,8,Female,Dermatology,Dr. Nair,06-09-2025,11-09-2025,Ear Infection,49442.07,36,Discharged
+P0132,Patient_0132,55,Female,Dermatology,Dr. Thomas,14-06-2025,20-06-2025,Skin Allergy,31845.42,165,Discharged
+P0133,Patient_0133,19,Female,ENT,Dr. Bose,26-03-2025,29-03-2025,Fracture,35345.33,133,Discharged
+P0134,Patient_0134,2,Male,ENT,Dr. Bose,16-07-2025,20-07-2025,Skin Allergy,13769.15,9,Discharged
+P0135,Patient_0135,53,Female,General Medicine,Dr. Singh,13-09-2025,27-09-2025,Fracture,48740.09,112,Discharged
+P0136,Patient_0136,87,Female,Cardiology,Dr. Mehta,21-07-2025,04-08-2025,Hypertension,24496.53,18,Discharged
+P0137,Patient_0137,73,Female,Cardiology,Dr. Mehta,09-02-2025,11-02-2025,Migraine,21374.34,158,Discharged
+P0138,Patient_0138,37,Male,Neurology,Dr. Iyer,29-01-2025,11-02-2025,Diabetes,26718.25,46,Discharged
+P0139,Patient_0139,37,Male,Pediatrics,Dr. Das,10-02-2025,16-02-2025,Diabetes,36150.03,121,Discharged
+P0140,Patient_0140,31,Female,Neurology,Dr. Khan,08-12-2025,13-12-2025,Ear Infection,12911.17,57,Discharged
+P0141,Patient_0141,62,Female,ENT,Dr. Gupta,22-06-2025,23-06-2025,Ear Infection,18016.63,58,Discharged
+P0142,Patient_0142,26,Male,Orthopedics,Dr. Reddy,12-07-2025,15-07-2025,Migraine,14790.34,168,Discharged
+P0143,Patient_0143,54,Female,Cardiology,Dr. Rao,06-07-2025,13-07-2025,Skin Allergy,47727.3,154,Discharged
+P0144,Patient_0144,20,Male,General Medicine,Dr. Singh,08-11-2025,09-11-2025,Fracture,3045.58,113,Discharged
+P0145,Patient_0145,73,Male,Orthopedics,Dr. Shah,20-07-2025,30-07-2025,Hypertension,20933.28,65,Discharged
+P0146,Patient_0146,35,Male,Orthopedics,Dr. Shah,14-04-2025,24-04-2025,Viral Fever,615.8,106,Discharged
+P0147,Patient_0147,59,Male,Neurology,Dr. Khan,12-01-2025,15-01-2025,Viral Fever,39605.67,61,Discharged
+P0148,Patient_0148,88,Male,ENT,Dr. Gupta,30-10-2025,11-11-2025,Skin Allergy,40424.78,122,Discharged
+P0149,Patient_0149,12,Male,Dermatology,Dr. Nair,19-07-2025,,Diabetes,3053.99,30,Admitted
+P0150,Patient_0150,17,Male,ENT,Dr. Gupta,15-10-2025,25-10-2025,Viral Fever,23923.9,139,Discharged
+P0151,Patient_0151,48,Female,Dermatology,Dr. Thomas,01-12-2025,06-12-2025,Migraine,47241.19,86,Discharged
+P0152,Patient_0152,24,Male,ENT,Dr. Gupta,13-04-2025,14-04-2025,Fracture,24312.56,135,Discharged
+P0153,Patient_0153,87,Female,General Medicine,Dr. Singh,20-06-2025,28-06-2025,Skin Allergy,40296.86,8,Discharged
+P0154,Patient_0154,42,Female,General Medicine,Dr. Patel,29-07-2025,,Diabetes,1707.84,174,Admitted
+P0155,Patient_0155,18,Female,Neurology,Dr. Iyer,08-09-2025,15-09-2025,Migraine,3966.47,50,Discharged
+P0156,Patient_0156,62,Male,Pediatrics,Dr. Das,29-01-2025,12-02-2025,Hypertension,29247.48,125,Discharged
+P0157,Patient_0157,49,Male,Neurology,Dr. Khan,25-12-2025,29-12-2025,Asthma,15201.64,72,Discharged
+P0158,Patient_0158,53,Female,Neurology,Dr. Khan,20-10-2025,29-10-2025,Hypertension,5918.65,125,Discharged
+P0159,Patient_0159,61,Male,Pediatrics,Dr. Kumar,20-05-2025,,Fracture,21170.25,67,Admitted
+P0160,Patient_0160,25,Male,Dermatology,Dr. Thomas,10-12-2025,,Fracture,11967.75,152,Admitted
+P0161,Patient_0161,74,Male,General Medicine,Dr. Patel,04-03-2025,10-03-2025,Hypertension,11414.07,7,Discharged
+P0162,Patient_0162,87,Male,Dermatology,Dr. Nair,05-01-2025,10-01-2025,Migraine,30065.07,65,Discharged
+P0163,Patient_0163,88,Male,Orthopedics,Dr. Shah,27-06-2025,29-06-2025,Migraine,11609.81,124,Discharged
+P0164,Patient_0164,11,Male,General Medicine,Dr. Patel,30-03-2025,,Migraine,14011.49,33,Admitted
+P0165,Patient_0165,42,Male,Cardiology,Dr. Rao,14-07-2025,23-07-2025,Ear Infection,46613.68,143,Discharged
+P0166,Patient_0166,38,Female,Orthopedics,Dr. Reddy,14-08-2025,22-08-2025,Viral Fever,2914.79,150,Discharged
+P0167,Patient_0167,28,Male,Dermatology,Dr. Nair,06-02-2025,18-02-2025,Hypertension,3545.09,49,Discharged
+P0168,Patient_0168,56,Female,Dermatology,Dr. Thomas,15-12-2025,18-12-2025,Ear Infection,28503.73,37,Discharged
+P0169,Patient_0169,59,Male,Dermatology,Dr. Thomas,04-08-2025,07-08-2025,Hypertension,17033.44,49,Discharged
+P0170,Patient_0170,27,Female,Cardiology,Dr. Mehta,30-06-2025,10-07-2025,Skin Allergy,44141.04,49,Discharged
+P0171,Patient_0171,42,Female,Neurology,Dr. Iyer,06-09-2025,09-09-2025,Migraine,11816.95,43,Discharged
+P0172,Patient_0172,77,Male,ENT,Dr. Gupta,23-03-2025,27-03-2025,Skin Allergy,10060.08,17,Discharged
+P0173,Patient_0173,60,Female,Dermatology,Dr. Thomas,04-06-2025,05-06-2025,Viral Fever,39102.35,74,Discharged
+P0174,Patient_0174,63,Female,Orthopedics,Dr. Shah,15-03-2025,,Skin Allergy,46635.39,26,Admitted
+P0175,Patient_0175,64,Male,Pediatrics,Dr. Das,18-12-2025,22-12-2025,Asthma,35574.31,122,Discharged
+P0176,Patient_0176,82,Female,Cardiology,Dr. Mehta,22-01-2025,01-02-2025,Ear Infection,33964.59,168,Discharged
+P0177,Patient_0177,7,Male,Orthopedics,Dr. Reddy,15-08-2025,19-08-2025,Hypertension,16518.71,83,Discharged
+P0178,Patient_0178,46,Female,Orthopedics,Dr. Reddy,27-02-2025,06-03-2025,Fracture,21595.97,145,Discharged
+P0179,Patient_0179,75,Female,Cardiology,Dr. Mehta,08-02-2025,15-02-2025,Diabetes,38754.73,88,Discharged
+P0180,Patient_0180,56,Female,Dermatology,Dr. Nair,27-01-2025,,Viral Fever,45521.46,105,Admitted
+P0181,Patient_0181,69,Male,Orthopedics,Dr. Reddy,25-03-2025,31-03-2025,Hypertension,16376.77,170,Discharged
+P0182,Patient_0182,25,Female,ENT,Dr. Gupta,11-06-2025,24-06-2025,Diabetes,43285.73,31,Discharged
+P0183,Patient_0183,79,Male,Pediatrics,Dr. Das,25-05-2025,07-06-2025,Diabetes,38170.69,135,Discharged
+P0184,Patient_0184,3,Female,General Medicine,Dr. Patel,30-06-2025,,Skin Allergy,24335.36,21,Admitted
+P0185,Patient_0185,38,Female,Dermatology,Dr. Nair,24-08-2025,28-08-2025,Fracture,3678.34,121,Discharged
+P0186,Patient_0186,77,Male,Neurology,Dr. Iyer,10-12-2025,18-12-2025,Viral Fever,4086.12,68,Discharged
+P0187,Patient_0187,45,Male,Neurology,Dr. Khan,05-04-2025,11-04-2025,Fracture,39102.62,140,Discharged
+P0188,Patient_0188,17,Female,Orthopedics,Dr. Reddy,02-08-2025,05-08-2025,Asthma,7553.53,84,Discharged
+P0189,Patient_0189,74,Female,Dermatology,Dr. Thomas,27-03-2025,08-04-2025,Diabetes,16659.83,6,Discharged
+P0190,Patient_0190,33,Male,Cardiology,Dr. Mehta,16-10-2025,25-10-2025,Diabetes,20147.7,170,Discharged
+P0191,Patient_0191,15,Female,ENT,Dr. Gupta,31-03-2025,14-04-2025,Skin Allergy,33684.08,108,Discharged
+P0192,Patient_0192,9,Female,Orthopedics,Dr. Reddy,13-11-2025,,Skin Allergy,30840.74,45,Admitted
+P0193,Patient_0193,62,Female,Neurology,Dr. Iyer,23-07-2025,,Skin Allergy,40833.84,11,Admitted
+P0194,Patient_0194,22,Female,Orthopedics,Dr. Reddy,25-03-2025,29-03-2025,Migraine,2517.33,110,Discharged
+P0195,Patient_0195,25,Male,Dermatology,Dr. Nair,12-01-2025,19-01-2025,Diabetes,16786.36,104,Discharged
+P0196,Patient_0196,32,Male,General Medicine,Dr. Patel,09-08-2025,16-08-2025,Diabetes,1532.63,154,Discharged
+P0197,Patient_0197,3,Female,General Medicine,Dr. Patel,18-12-2025,,Migraine,34171.3,97,Admitted
+P0198,Patient_0198,49,Female,Dermatology,Dr. Nair,26-07-2025,27-07-2025,Skin Allergy,21087.41,28,Discharged
+P0199,Patient_0199,20,Female,Pediatrics,Dr. Das,20-10-2025,24-10-2025,Diabetes,43418.06,100,Discharged
+P0200,Patient_0200,66,Male,Cardiology,Dr. Mehta,07-09-2025,12-09-2025,Fracture,21375.19,174,Discharged
+P0201,Patient_0201,3,Male,Orthopedics,Dr. Shah,05-07-2025,11-07-2025,Ear Infection,41881.9,103,Discharged
+P0202,Patient_0202,87,Female,Neurology,Dr. Iyer,08-01-2025,,Asthma,48584.06,123,Admitted
+P0203,Patient_0203,62,Female,General Medicine,Dr. Patel,21-11-2025,27-11-2025,Viral Fever,22542.61,88,Discharged
+P0204,Patient_0204,89,Male,Neurology,Dr. Iyer,19-08-2025,25-08-2025,Diabetes,42970.32,9,Discharged
+P0205,Patient_0205,31,Male,ENT,Dr. Gupta,13-06-2025,26-06-2025,Migraine,22380.21,84,Discharged
+P0206,Patient_0206,1,Male,Neurology,Dr. Iyer,03-04-2025,13-04-2025,Ear Infection,31048.68,5,Discharged
+P0207,Patient_0207,37,Male,Cardiology,Dr. Rao,05-03-2025,11-03-2025,Fracture,23994.23,124,Discharged
+P0208,Patient_0208,6,Female,Pediatrics,Dr. Kumar,08-11-2025,20-11-2025,Viral Fever,2192.29,82,Discharged
+P0209,Patient_0209,1,Male,Neurology,Dr. Khan,20-10-2025,24-10-2025,Asthma,9410.52,63,Discharged
+P0210,Patient_0210,12,Female,General Medicine,Dr. Patel,10-06-2025,11-06-2025,Viral Fever,24254.91,47,Discharged
+P0211,Patient_0211,39,Male,Dermatology,Dr. Thomas,05-08-2025,,Skin Allergy,26325.64,155,Admitted
+P0212,Patient_0212,45,Female,Pediatrics,Dr. Das,21-10-2025,25-10-2025,Diabetes,10491.75,123,Discharged
+P0213,Patient_0213,29,Female,Neurology,Dr. Iyer,07-12-2025,08-12-2025,Viral Fever,48185.67,179,Discharged
+P0214,Patient_0214,43,Female,Neurology,Dr. Iyer,12-07-2025,,Diabetes,12585.29,30,Admitted
+P0215,Patient_0215,72,Male,ENT,Dr. Gupta,20-08-2025,21-08-2025,Fracture,33987.41,151,Discharged
+P0216,Patient_0216,90,Female,ENT,Dr. Gupta,22-05-2025,27-05-2025,Diabetes,49970.98,67,Discharged
+P0217,Patient_0217,13,Male,Cardiology,Dr. Rao,10-06-2025,,Viral Fever,14789.94,72,Admitted
+P0218,Patient_0218,19,Female,Neurology,Dr. Iyer,12-04-2025,,Diabetes,43955.61,27,Admitted
+P0219,Patient_0219,54,Male,Orthopedics,Dr. Reddy,31-12-2025,11-01-2026,Viral Fever,16567,80,Discharged
+P0220,Patient_0220,89,Male,Neurology,Dr. Khan,18-07-2025,23-07-2025,Ear Infection,18975.96,176,Discharged
+P0221,Patient_0221,78,Female,Dermatology,Dr. Thomas,24-09-2025,27-09-2025,Asthma,25272.04,89,Discharged
+P0222,Patient_0222,26,Male,Neurology,Dr. Iyer,24-11-2025,26-11-2025,Viral Fever,20241.73,41,Discharged
+P0223,Patient_0223,48,Male,ENT,Dr. Gupta,27-10-2025,31-10-2025,Asthma,36047.09,127,Discharged
+P0224,Patient_0224,80,Male,Orthopedics,Dr. Reddy,21-01-2025,28-01-2025,Fracture,47755.67,40,Discharged
+P0225,Patient_0225,86,Male,Orthopedics,Dr. Shah,20-02-2025,,Asthma,24550.65,121,Admitted
+P0226,Patient_0226,35,Female,Pediatrics,Dr. Das,27-01-2025,09-02-2025,Diabetes,30711.52,150,Discharged
+P0227,Patient_0227,75,Male,Neurology,Dr. Khan,18-03-2025,22-03-2025,Fracture,9481.2,145,Discharged
+P0228,Patient_0228,61,Female,ENT,Dr. Gupta,12-03-2025,20-03-2025,Fracture,21514.11,122,Discharged
+P0229,Patient_0229,45,Female,ENT,Dr. Bose,06-11-2025,07-11-2025,Migraine,627.91,154,Discharged
+P0230,Patient_0230,26,Male,Dermatology,Dr. Nair,04-10-2025,10-10-2025,Diabetes,9151.29,125,Discharged
+P0231,Patient_0231,49,Female,General Medicine,Dr. Singh,19-06-2025,27-06-2025,Viral Fever,15451.99,156,Discharged
+P0232,Patient_0232,89,Female,Orthopedics,Dr. Reddy,10-04-2025,22-04-2025,Fracture,7910.35,73,Discharged
+P0233,Patient_0233,33,Male,ENT,Dr. Bose,18-02-2025,21-02-2025,Hypertension,9333.08,41,Discharged
+P0234,Patient_0234,78,Male,ENT,Dr. Bose,09-06-2025,20-06-2025,Hypertension,25089.96,6,Discharged
+P0235,Patient_0235,42,Female,Orthopedics,Dr. Reddy,20-09-2025,25-09-2025,Skin Allergy,36363.58,28,Discharged
+P0236,Patient_0236,42,Female,Pediatrics,Dr. Kumar,29-10-2025,01-11-2025,Viral Fever,4431.26,101,Discharged
+P0237,Patient_0237,70,Male,Pediatrics,Dr. Kumar,14-03-2025,22-03-2025,Fracture,22399.29,64,Discharged
+P0238,Patient_0238,21,Female,Neurology,Dr. Iyer,05-01-2025,17-01-2025,Ear Infection,32718.43,48,Discharged
+P0239,Patient_0239,2,Male,General Medicine,Dr. Patel,27-02-2025,02-03-2025,Diabetes,18465.74,39,Discharged
+P0240,Patient_0240,44,Female,Neurology,Dr. Iyer,13-10-2025,17-10-2025,Viral Fever,9177.5,35,Discharged
+P0241,Patient_0241,55,Female,ENT,Dr. Gupta,07-11-2025,17-11-2025,Hypertension,15392.23,140,Discharged
+P0242,Patient_0242,5,Female,Pediatrics,Dr. Das,03-01-2025,17-01-2025,Ear Infection,27227.88,125,Discharged
+P0243,Patient_0243,82,Female,Dermatology,Dr. Nair,29-05-2025,02-06-2025,Ear Infection,6821.82,20,Discharged
+P0244,Patient_0244,14,Female,Pediatrics,Dr. Kumar,07-02-2025,11-02-2025,Skin Allergy,13524.07,70,Discharged
+P0245,Patient_0245,73,Male,Cardiology,Dr. Rao,07-12-2025,,Migraine,20150.59,155,Admitted
+P0246,Patient_0246,35,Female,Neurology,Dr. Khan,15-07-2025,17-07-2025,Skin Allergy,49611.82,105,Discharged
+P0247,Patient_0247,82,Male,Pediatrics,Dr. Kumar,12-01-2025,13-01-2025,Asthma,43959.73,162,Discharged
+P0248,Patient_0248,52,Female,Dermatology,Dr. Nair,14-05-2025,17-05-2025,Skin Allergy,20447.52,70,Discharged
+P0249,Patient_0249,20,Female,Orthopedics,Dr. Shah,10-05-2025,13-05-2025,Diabetes,41212.79,29,Discharged
+P0250,Patient_0250,14,Male,General Medicine,Dr. Patel,06-11-2025,,Ear Infection,38358.09,129,Admitted
+P0251,Patient_0251,8,Male,Pediatrics,Dr. Das,25-01-2025,07-02-2025,Fracture,7190.73,72,Discharged
+P0252,Patient_0252,78,Female,General Medicine,Dr. Patel,12-01-2025,24-01-2025,Viral Fever,5730.4,138,Discharged
+P0253,Patient_0253,23,Male,General Medicine,Dr. Singh,12-02-2025,26-02-2025,Migraine,28439.83,166,Discharged
+P0254,Patient_0254,50,Male,Neurology,Dr. Khan,11-12-2025,13-12-2025,Ear Infection,15219.07,87,Discharged
+P0255,Patient_0255,62,Female,Cardiology,Dr. Rao,09-04-2025,14-04-2025,Skin Allergy,34761.99,101,Discharged
+P0256,Patient_0256,52,Male,Pediatrics,Dr. Das,17-09-2025,24-09-2025,Fracture,26588.55,67,Discharged
+P0257,Patient_0257,7,Male,General Medicine,Dr. Patel,26-04-2025,10-05-2025,Asthma,41463.13,90,Discharged
+P0258,Patient_0258,21,Female,General Medicine,Dr. Patel,02-07-2025,04-07-2025,Skin Allergy,29316.34,62,Discharged
+P0259,Patient_0259,85,Male,ENT,Dr. Gupta,06-03-2025,19-03-2025,Viral Fever,47999.04,168,Discharged
+P0260,Patient_0260,52,Female,Cardiology,Dr. Rao,07-07-2025,18-07-2025,Viral Fever,24667.94,38,Discharged
+P0261,Patient_0261,52,Male,Pediatrics,Dr. Das,22-04-2025,04-05-2025,Diabetes,39358.32,145,Discharged
+P0262,Patient_0262,41,Male,Cardiology,Dr. Mehta,15-04-2025,16-04-2025,Fracture,4282.63,101,Discharged
+P0263,Patient_0263,21,Female,Neurology,Dr. Khan,30-08-2025,09-09-2025,Skin Allergy,33138.02,83,Discharged
+P0264,Patient_0264,69,Female,Cardiology,Dr. Mehta,09-12-2025,,Hypertension,22442.02,12,Admitted
+P0265,Patient_0265,1,Male,General Medicine,Dr. Singh,19-07-2025,28-07-2025,Ear Infection,5715.69,21,Discharged
+P0266,Patient_0266,31,Female,General Medicine,Dr. Patel,28-05-2025,02-06-2025,Migraine,48552.12,139,Discharged
+P0267,Patient_0267,5,Male,Orthopedics,Dr. Shah,28-01-2025,31-01-2025,Asthma,38336.45,68,Discharged
+P0268,Patient_0268,8,Female,Neurology,Dr. Iyer,07-02-2025,,Hypertension,48811.55,53,Admitted
+P0269,Patient_0269,89,Female,Pediatrics,Dr. Kumar,20-11-2025,04-12-2025,Asthma,44842.82,14,Discharged
+P0270,Patient_0270,2,Female,General Medicine,Dr. Singh,13-06-2025,25-06-2025,Viral Fever,46054.71,148,Discharged
+P0271,Patient_0271,17,Female,Pediatrics,Dr. Das,14-08-2025,25-08-2025,Skin Allergy,5203.08,63,Discharged
+P0272,Patient_0272,22,Female,Dermatology,Dr. Thomas,04-05-2025,14-05-2025,Fracture,6514.32,36,Discharged
+P0273,Patient_0273,32,Female,Orthopedics,Dr. Reddy,23-06-2025,24-06-2025,Skin Allergy,42402.46,179,Discharged
+P0274,Patient_0274,8,Female,Neurology,Dr. Iyer,29-05-2025,11-06-2025,Asthma,38934.15,90,Discharged
+P0275,Patient_0275,29,Male,Dermatology,Dr. Thomas,23-08-2025,,Diabetes,7020.57,31,Admitted
+P0276,Patient_0276,44,Male,Neurology,Dr. Iyer,05-04-2025,08-04-2025,Migraine,38030.16,101,Discharged
+P0277,Patient_0277,29,Female,Orthopedics,Dr. Reddy,10-07-2025,16-07-2025,Fracture,31996.42,132,Discharged
+P0278,Patient_0278,16,Female,General Medicine,Dr. Singh,21-04-2025,29-04-2025,Fracture,36459.85,136,Discharged
+P0279,Patient_0279,89,Female,Orthopedics,Dr. Reddy,12-08-2025,22-08-2025,Ear Infection,40848.36,159,Discharged
+P0280,Patient_0280,36,Female,Neurology,Dr. Iyer,22-04-2025,05-05-2025,Diabetes,42078.22,16,Discharged
+P0281,Patient_0281,20,Male,Cardiology,Dr. Mehta,14-01-2025,,Migraine,42177.53,74,Admitted
+P0282,Patient_0282,4,Female,Orthopedics,Dr. Shah,11-04-2025,21-04-2025,Ear Infection,11251.85,158,Discharged
+P0283,Patient_0283,21,Female,General Medicine,Dr. Patel,18-08-2025,23-08-2025,Asthma,18096.9,61,Discharged
+P0284,Patient_0284,4,Male,General Medicine,Dr. Patel,20-01-2025,21-01-2025,Migraine,3710.25,84,Discharged
+P0285,Patient_0285,24,Female,Neurology,Dr. Iyer,24-02-2025,28-02-2025,Diabetes,30306.21,64,Discharged
+P0286,Patient_0286,24,Male,Orthopedics,Dr. Shah,01-11-2025,15-11-2025,Asthma,49107.47,121,Discharged
+P0287,Patient_0287,55,Male,ENT,Dr. Bose,22-12-2025,25-12-2025,Hypertension,4885.72,120,Discharged
+P0288,Patient_0288,75,Male,Cardiology,Dr. Mehta,08-09-2025,20-09-2025,Asthma,32306.98,149,Discharged
+P0289,Patient_0289,15,Female,Dermatology,Dr. Nair,17-09-2025,21-09-2025,Asthma,37487.37,107,Discharged
+P0290,Patient_0290,61,Female,Cardiology,Dr. Mehta,31-03-2025,05-04-2025,Migraine,1796.74,117,Discharged
+P0291,Patient_0291,81,Male,Dermatology,Dr. Nair,11-09-2025,17-09-2025,Migraine,47063.62,174,Discharged
+P0292,Patient_0292,64,Male,Orthopedics,Dr. Shah,29-10-2025,08-11-2025,Hypertension,22041.43,9,Discharged
+P0293,Patient_0293,39,Female,Pediatrics,Dr. Kumar,11-03-2025,21-03-2025,Hypertension,39120.55,104,Discharged
+P0294,Patient_0294,60,Male,Dermatology,Dr. Nair,24-10-2025,30-10-2025,Fracture,33019.28,40,Discharged
+P0295,Patient_0295,7,Male,General Medicine,Dr. Singh,30-12-2025,09-01-2026,Fracture,39462.77,142,Discharged
+P0296,Patient_0296,44,Male,Dermatology,Dr. Nair,16-04-2025,25-04-2025,Fracture,2163.87,88,Discharged
+P0297,Patient_0297,68,Female,Neurology,Dr. Khan,07-09-2025,18-09-2025,Migraine,17693.49,131,Discharged
+P0298,Patient_0298,88,Male,ENT,Dr. Gupta,09-06-2025,17-06-2025,Skin Allergy,19975.67,158,Discharged
+P0299,Patient_0299,21,Female,Pediatrics,Dr. Kumar,22-05-2025,31-05-2025,Migraine,36395.21,169,Discharged
+P0300,Patient_0300,61,Male,Cardiology,Dr. Rao,11-12-2025,16-12-2025,Diabetes,36140.4,131,Discharged
+P0301,Patient_0301,81,Female,Neurology,Dr. Khan,23-11-2025,29-11-2025,Viral Fever,43076.91,47,Discharged
+P0302,Patient_0302,70,Female,Cardiology,Dr. Mehta,27-03-2025,28-03-2025,Diabetes,24492.47,89,Discharged
+P0303,Patient_0303,66,Female,General Medicine,Dr. Patel,02-01-2025,08-01-2025,Ear Infection,20882.39,129,Discharged
+P0304,Patient_0304,40,Female,ENT,Dr. Gupta,27-03-2025,08-04-2025,Migraine,23232.37,67,Discharged
+P0305,Patient_0305,26,Male,Cardiology,Dr. Mehta,01-02-2025,08-02-2025,Asthma,37828.33,147,Discharged
+P0306,Patient_0306,14,Male,General Medicine,Dr. Singh,20-03-2025,26-03-2025,Hypertension,28229.02,32,Discharged
+P0307,Patient_0307,3,Female,Neurology,Dr. Iyer,07-03-2025,16-03-2025,Hypertension,19841.05,10,Discharged
+P0308,Patient_0308,43,Male,ENT,Dr. Bose,06-10-2025,15-10-2025,Migraine,10182.66,16,Discharged
+P0309,Patient_0309,41,Female,Neurology,Dr. Khan,08-01-2025,16-01-2025,Viral Fever,15961.28,141,Discharged
+P0310,Patient_0310,60,Female,ENT,Dr. Gupta,26-08-2025,03-09-2025,Fracture,8718.7,84,Discharged
+P0311,Patient_0311,40,Female,Orthopedics,Dr. Reddy,31-12-2025,,Fracture,10499.78,12,Admitted
+P0312,Patient_0312,70,Female,General Medicine,Dr. Patel,25-06-2025,06-07-2025,Migraine,44179.61,16,Discharged
+P0313,Patient_0313,63,Male,Orthopedics,Dr. Reddy,29-10-2025,,Viral Fever,33562.04,17,Admitted
+P0314,Patient_0314,59,Male,Neurology,Dr. Iyer,17-09-2025,,Migraine,34499.62,135,Admitted
+P0315,Patient_0315,26,Female,Cardiology,Dr. Mehta,15-07-2025,24-07-2025,Viral Fever,48686.14,13,Discharged
+P0316,Patient_0316,11,Female,Pediatrics,Dr. Kumar,14-05-2025,17-05-2025,Fracture,23233.63,135,Discharged
+P0317,Patient_0317,28,Female,Pediatrics,Dr. Das,13-10-2025,23-10-2025,Asthma,36094.33,167,Discharged
+P0318,Patient_0318,82,Female,Pediatrics,Dr. Kumar,03-02-2025,12-02-2025,Hypertension,22057.52,132,Discharged
+P0319,Patient_0319,15,Male,Dermatology,Dr. Nair,30-09-2025,05-10-2025,Hypertension,6750.1,20,Discharged
+P0320,Patient_0320,28,Male,Neurology,Dr. Khan,07-03-2025,10-03-2025,Asthma,42858.99,128,Discharged
+P0321,Patient_0321,67,Female,Cardiology,Dr. Mehta,04-09-2025,11-09-2025,Hypertension,11168.73,147,Discharged
+P0322,Patient_0322,53,Female,ENT,Dr. Gupta,21-01-2025,24-01-2025,Asthma,45228.59,149,Discharged
+P0323,Patient_0323,82,Male,ENT,Dr. Bose,21-12-2025,02-01-2026,Asthma,33701.25,155,Discharged
+P0324,Patient_0324,38,Female,Orthopedics,Dr. Shah,01-04-2025,03-04-2025,Viral Fever,27559.09,39,Discharged
+P0325,Patient_0325,25,Female,Orthopedics,Dr. Shah,30-01-2025,13-02-2025,Asthma,45944.79,154,Discharged
+P0326,Patient_0326,42,Male,Cardiology,Dr. Rao,24-03-2025,,Fracture,1391.32,75,Admitted
+P0327,Patient_0327,19,Male,Dermatology,Dr. Thomas,04-03-2025,13-03-2025,Asthma,11312.94,65,Discharged
+P0328,Patient_0328,52,Male,Pediatrics,Dr. Das,13-10-2025,22-10-2025,Migraine,4174.92,82,Discharged
+P0329,Patient_0329,8,Female,Dermatology,Dr. Nair,10-02-2025,14-02-2025,Viral Fever,29864.47,173,Discharged
+P0330,Patient_0330,62,Male,ENT,Dr. Gupta,12-09-2025,19-09-2025,Asthma,21744.54,15,Discharged
+P0331,Patient_0331,69,Female,Dermatology,Dr. Thomas,19-02-2025,24-02-2025,Viral Fever,30149.44,165,Discharged
+P0332,Patient_0332,35,Male,General Medicine,Dr. Patel,20-07-2025,02-08-2025,Ear Infection,47813.31,12,Discharged
+P0333,Patient_0333,76,Female,General Medicine,Dr. Singh,09-12-2025,17-12-2025,Skin Allergy,30295.21,30,Discharged
+P0334,Patient_0334,51,Female,Pediatrics,Dr. Das,03-04-2025,09-04-2025,Hypertension,35280.37,136,Discharged
+P0335,Patient_0335,76,Male,ENT,Dr. Bose,14-12-2025,26-12-2025,Asthma,13502.44,166,Discharged
+P0336,Patient_0336,38,Female,Orthopedics,Dr. Shah,27-12-2025,28-12-2025,Hypertension,644.59,65,Discharged
+P0337,Patient_0337,83,Female,Pediatrics,Dr. Das,19-09-2025,,Hypertension,22798.03,113,Admitted
+P0338,Patient_0338,48,Male,Cardiology,Dr. Mehta,21-12-2025,29-12-2025,Ear Infection,29747.94,53,Discharged
+P0339,Patient_0339,90,Male,Dermatology,Dr. Nair,09-07-2025,17-07-2025,Viral Fever,28816.41,66,Discharged
+P0340,Patient_0340,9,Female,Neurology,Dr. Khan,29-12-2025,,Hypertension,31044.79,92,Admitted
+P0341,Patient_0341,41,Male,General Medicine,Dr. Singh,03-11-2025,14-11-2025,Ear Infection,35261.81,151,Discharged
+P0342,Patient_0342,40,Female,Orthopedics,Dr. Reddy,29-11-2025,13-12-2025,Fracture,44171.8,113,Discharged
+P0343,Patient_0343,69,Female,Pediatrics,Dr. Kumar,28-08-2025,29-08-2025,Migraine,604.14,162,Discharged
+P0344,Patient_0344,82,Female,General Medicine,Dr. Patel,03-08-2025,04-08-2025,Fracture,19500.02,131,Discharged
+P0345,Patient_0345,28,Female,Pediatrics,Dr. Das,23-03-2025,28-03-2025,Hypertension,4014.88,126,Discharged
+P0346,Patient_0346,63,Male,Orthopedics,Dr. Reddy,23-05-2025,,Diabetes,18415.04,79,Admitted
+P0347,Patient_0347,73,Male,General Medicine,Dr. Singh,23-09-2025,07-10-2025,Fracture,9006.5,159,Discharged
+P0348,Patient_0348,16,Female,General Medicine,Dr. Patel,02-01-2025,15-01-2025,Diabetes,1079.48,16,Discharged
+P0349,Patient_0349,79,Female,Orthopedics,Dr. Reddy,23-08-2025,24-08-2025,Viral Fever,40497.12,131,Discharged
+P0350,Patient_0350,28,Male,ENT,Dr. Gupta,06-10-2025,14-10-2025,Migraine,21781.59,103,Discharged
+P0351,Patient_0351,30,Female,General Medicine,Dr. Patel,14-03-2025,19-03-2025,Diabetes,19519.86,160,Discharged
+P0352,Patient_0352,75,Female,Pediatrics,Dr. Das,01-12-2025,10-12-2025,Diabetes,18817.59,122,Discharged
+P0353,Patient_0353,37,Male,Pediatrics,Dr. Das,16-06-2025,18-06-2025,Viral Fever,44559.8,51,Discharged
+P0354,Patient_0354,18,Female,Pediatrics,Dr. Kumar,02-10-2025,15-10-2025,Migraine,19600.79,130,Discharged
+P0355,Patient_0355,69,Female,Orthopedics,Dr. Shah,01-11-2025,02-11-2025,Ear Infection,11285.68,69,Discharged
+P0356,Patient_0356,30,Female,ENT,Dr. Gupta,23-04-2025,,Migraine,26829.68,49,Admitted
+P0357,Patient_0357,64,Male,Pediatrics,Dr. Das,03-06-2025,14-06-2025,Migraine,1655.93,63,Discharged
+P0358,Patient_0358,37,Female,General Medicine,Dr. Patel,02-09-2025,16-09-2025,Viral Fever,23963.32,138,Discharged
+P0359,Patient_0359,29,Male,Pediatrics,Dr. Kumar,01-10-2025,13-10-2025,Skin Allergy,8003.42,149,Discharged
+P0360,Patient_0360,37,Male,General Medicine,Dr. Singh,12-08-2025,18-08-2025,Viral Fever,27314.39,90,Discharged
+P0361,Patient_0361,32,Male,General Medicine,Dr. Singh,09-12-2025,12-12-2025,Diabetes,3353.56,178,Discharged
+P0362,Patient_0362,68,Male,ENT,Dr. Bose,21-01-2025,02-02-2025,Fracture,29357.73,129,Discharged
+P0363,Patient_0363,51,Male,Orthopedics,Dr. Reddy,21-04-2025,23-04-2025,Migraine,44075.58,108,Discharged
+P0364,Patient_0364,37,Male,Dermatology,Dr. Nair,06-09-2025,14-09-2025,Ear Infection,2453.25,149,Discharged
+P0365,Patient_0365,64,Male,General Medicine,Dr. Singh,13-06-2025,19-06-2025,Diabetes,36246.09,177,Discharged
+P0366,Patient_0366,11,Male,ENT,Dr. Gupta,20-05-2025,26-05-2025,Viral Fever,39813.43,24,Discharged
+P0367,Patient_0367,17,Male,Cardiology,Dr. Rao,15-02-2025,,Diabetes,49058.88,56,Admitted
+P0368,Patient_0368,75,Male,Dermatology,Dr. Thomas,02-07-2025,12-07-2025,Ear Infection,22340.57,159,Discharged
+P0369,Patient_0369,81,Male,Orthopedics,Dr. Reddy,11-07-2025,20-07-2025,Asthma,23070.97,96,Discharged
+P0370,Patient_0370,35,Female,Orthopedics,Dr. Reddy,24-06-2025,28-06-2025,Hypertension,3443.84,177,Discharged
+P0371,Patient_0371,72,Male,Cardiology,Dr. Rao,03-12-2025,04-12-2025,Asthma,13174.35,73,Discharged
+P0372,Patient_0372,22,Male,General Medicine,Dr. Patel,08-07-2025,15-07-2025,Migraine,43666.39,142,Discharged
+P0373,Patient_0373,76,Female,Neurology,Dr. Khan,16-11-2025,30-11-2025,Ear Infection,36786.03,34,Discharged
+P0374,Patient_0374,8,Female,Cardiology,Dr. Rao,10-08-2025,,Ear Infection,15083.66,139,Admitted
+P0375,Patient_0375,1,Male,Orthopedics,Dr. Reddy,06-03-2025,10-03-2025,Viral Fever,37794.68,137,Discharged
+P0376,Patient_0376,36,Male,Pediatrics,Dr. Das,08-05-2025,17-05-2025,Skin Allergy,4885.93,13,Discharged
+P0377,Patient_0377,75,Male,Neurology,Dr. Iyer,17-09-2025,01-10-2025,Migraine,31788.45,177,Discharged
+P0378,Patient_0378,16,Female,Neurology,Dr. Iyer,14-02-2025,27-02-2025,Hypertension,25280.9,128,Discharged
+P0379,Patient_0379,13,Female,Dermatology,Dr. Nair,07-07-2025,09-07-2025,Skin Allergy,12003.02,43,Discharged
+P0380,Patient_0380,55,Male,Orthopedics,Dr. Shah,03-08-2025,17-08-2025,Viral Fever,29371.25,43,Discharged
+P0381,Patient_0381,21,Male,Cardiology,Dr. Rao,21-08-2025,,Migraine,32566.96,35,Admitted
+P0382,Patient_0382,74,Female,Cardiology,Dr. Mehta,02-07-2025,09-07-2025,Ear Infection,27955.54,152,Discharged
+P0383,Patient_0383,53,Female,Neurology,Dr. Khan,14-01-2025,16-01-2025,Asthma,28382.8,8,Discharged
+P0384,Patient_0384,12,Male,General Medicine,Dr. Singh,28-02-2025,07-03-2025,Asthma,44158.61,102,Discharged
+P0385,Patient_0385,79,Male,ENT,Dr. Bose,16-03-2025,25-03-2025,Hypertension,25800.89,158,Discharged
+P0386,Patient_0386,87,Female,Neurology,Dr. Iyer,06-04-2025,12-04-2025,Ear Infection,689.09,73,Discharged
+P0387,Patient_0387,65,Male,Pediatrics,Dr. Kumar,16-11-2025,,Hypertension,42214.24,176,Admitted
+P0388,Patient_0388,13,Male,Pediatrics,Dr. Kumar,10-04-2025,,Asthma,19177.24,169,Admitted
+P0389,Patient_0389,33,Female,Cardiology,Dr. Rao,05-07-2025,12-07-2025,Hypertension,35340.93,142,Discharged
+P0390,Patient_0390,13,Male,ENT,Dr. Bose,23-01-2025,28-01-2025,Ear Infection,38171.37,21,Discharged
+P0391,Patient_0391,84,Male,Pediatrics,Dr. Kumar,08-10-2025,22-10-2025,Fracture,49973.58,149,Discharged
+P0392,Patient_0392,41,Male,General Medicine,Dr. Singh,31-10-2025,07-11-2025,Ear Infection,10839.69,109,Discharged
+P0393,Patient_0393,31,Female,Pediatrics,Dr. Das,13-01-2025,15-01-2025,Hypertension,33039,58,Discharged
+P0394,Patient_0394,34,Male,Dermatology,Dr. Thomas,10-04-2025,23-04-2025,Ear Infection,32756.17,22,Discharged
+P0395,Patient_0395,21,Female,Orthopedics,Dr. Shah,28-01-2025,03-02-2025,Asthma,10361.16,104,Discharged
+P0396,Patient_0396,57,Male,General Medicine,Dr. Patel,09-09-2025,20-09-2025,Asthma,26035.16,48,Discharged
+P0397,Patient_0397,37,Female,ENT,Dr. Gupta,22-02-2025,04-03-2025,Diabetes,1456.72,104,Discharged
+P0398,Patient_0398,17,Female,Dermatology,Dr. Thomas,18-05-2025,21-05-2025,Fracture,991.23,175,Discharged
+P0399,Patient_0399,65,Female,Cardiology,Dr. Rao,16-08-2025,26-08-2025,Fracture,13729.01,108,Discharged
+P0400,Patient_0400,53,Female,Pediatrics,Dr. Kumar,05-07-2025,17-07-2025,Skin Allergy,40454.2,166,Discharged
+P0401,Patient_0401,25,Male,General Medicine,Dr. Singh,14-05-2025,21-05-2025,Diabetes,11551.54,61,Discharged
+P0402,Patient_0402,77,Male,Dermatology,Dr. Thomas,12-01-2025,23-01-2025,Skin Allergy,33941.21,164,Discharged
+P0403,Patient_0403,72,Male,Orthopedics,Dr. Shah,21-09-2025,22-09-2025,Migraine,15494.33,161,Discharged
+P0404,Patient_0404,77,Male,Cardiology,Dr. Mehta,06-06-2025,08-06-2025,Skin Allergy,33746.29,8,Discharged
+P0405,Patient_0405,56,Female,Neurology,Dr. Iyer,14-04-2025,23-04-2025,Diabetes,32407.26,36,Discharged
+P0406,Patient_0406,90,Female,Pediatrics,Dr. Kumar,05-10-2025,14-10-2025,Diabetes,44855.72,29,Discharged
+P0407,Patient_0407,53,Female,Neurology,Dr. Iyer,28-10-2025,31-10-2025,Fracture,19714.2,160,Discharged
+P0408,Patient_0408,88,Female,Orthopedics,Dr. Shah,17-11-2025,,Hypertension,44561.99,178,Admitted
+P0409,Patient_0409,84,Female,Neurology,Dr. Khan,09-10-2025,,Migraine,2705.91,165,Admitted
+P0410,Patient_0410,46,Male,Neurology,Dr. Iyer,14-08-2025,,Asthma,46468.68,82,Admitted
+P0411,Patient_0411,3,Female,Neurology,Dr. Iyer,29-10-2025,11-11-2025,Viral Fever,24326,112,Discharged
+P0412,Patient_0412,11,Male,Cardiology,Dr. Mehta,28-07-2025,08-08-2025,Fracture,48051.04,20,Discharged
+P0413,Patient_0413,64,Male,Pediatrics,Dr. Das,21-12-2025,,Asthma,28692.22,143,Admitted
+P0414,Patient_0414,55,Female,General Medicine,Dr. Patel,30-03-2025,01-04-2025,Diabetes,49068.3,8,Discharged
+P0415,Patient_0415,17,Male,Pediatrics,Dr. Kumar,12-10-2025,23-10-2025,Viral Fever,47668.39,166,Discharged
+P0416,Patient_0416,65,Male,ENT,Dr. Bose,08-01-2025,21-01-2025,Hypertension,8553.64,92,Discharged
+P0417,Patient_0417,9,Male,Neurology,Dr. Iyer,08-12-2025,21-12-2025,Fracture,18172.95,160,Discharged
+P0418,Patient_0418,42,Female,Neurology,Dr. Iyer,12-09-2025,23-09-2025,Diabetes,25976.84,180,Discharged
+P0419,Patient_0419,67,Female,Orthopedics,Dr. Reddy,05-10-2025,10-10-2025,Viral Fever,6365.88,13,Discharged
+P0420,Patient_0420,1,Female,Dermatology,Dr. Nair,05-09-2025,,Viral Fever,24336.69,71,Admitted
+P0421,Patient_0421,90,Female,Pediatrics,Dr. Kumar,27-04-2025,,Diabetes,49625.89,97,Admitted
+P0422,Patient_0422,65,Female,Pediatrics,Dr. Kumar,30-06-2025,11-07-2025,Diabetes,43929.1,152,Discharged
+P0423,Patient_0423,41,Male,Pediatrics,Dr. Kumar,09-12-2025,19-12-2025,Diabetes,47837.84,26,Discharged
+P0424,Patient_0424,69,Female,Neurology,Dr. Khan,25-08-2025,,Ear Infection,29214.4,103,Admitted
+P0425,Patient_0425,60,Male,Pediatrics,Dr. Kumar,09-10-2025,12-10-2025,Skin Allergy,47349.6,44,Discharged
+P0426,Patient_0426,15,Female,General Medicine,Dr. Patel,12-05-2025,19-05-2025,Viral Fever,29760.95,45,Discharged
+P0427,Patient_0427,68,Female,Orthopedics,Dr. Reddy,22-04-2025,29-04-2025,Migraine,25592.56,115,Discharged
+P0428,Patient_0428,24,Female,Orthopedics,Dr. Shah,09-02-2025,22-02-2025,Fracture,8003.96,120,Discharged
+P0429,Patient_0429,53,Female,ENT,Dr. Bose,31-12-2025,05-01-2026,Hypertension,29726.34,58,Discharged
+P0430,Patient_0430,7,Male,Dermatology,Dr. Thomas,23-12-2025,,Viral Fever,15545.15,7,Admitted
+P0431,Patient_0431,38,Male,Orthopedics,Dr. Reddy,08-12-2025,,Fracture,37223.87,145,Admitted
+P0432,Patient_0432,25,Female,ENT,Dr. Bose,10-11-2025,,Migraine,9489.89,130,Admitted
+P0433,Patient_0433,16,Female,Orthopedics,Dr. Shah,16-02-2025,22-02-2025,Viral Fever,27352.31,20,Discharged
+P0434,Patient_0434,59,Female,Orthopedics,Dr. Reddy,14-10-2025,24-10-2025,Asthma,29396.75,143,Discharged
+P0435,Patient_0435,48,Female,Neurology,Dr. Khan,02-08-2025,11-08-2025,Hypertension,6932.1,105,Discharged
+P0436,Patient_0436,51,Female,Dermatology,Dr. Nair,29-08-2025,30-08-2025,Hypertension,22716.28,108,Discharged
+P0437,Patient_0437,1,Male,ENT,Dr. Bose,06-04-2025,13-04-2025,Diabetes,36584.56,130,Discharged
+P0438,Patient_0438,73,Male,Cardiology,Dr. Mehta,22-03-2025,24-03-2025,Asthma,33424.74,7,Discharged
+P0439,Patient_0439,47,Male,Cardiology,Dr. Rao,04-03-2025,05-03-2025,Ear Infection,25064.81,19,Discharged
+P0440,Patient_0440,83,Male,Pediatrics,Dr. Das,01-02-2025,05-02-2025,Migraine,1065.19,62,Discharged
+P0441,Patient_0441,4,Female,Cardiology,Dr. Rao,27-09-2025,29-09-2025,Viral Fever,40947.84,125,Discharged
+P0442,Patient_0442,69,Male,Cardiology,Dr. Mehta,17-06-2025,20-06-2025,Asthma,6365.37,68,Discharged
+P0443,Patient_0443,43,Female,Dermatology,Dr. Nair,27-05-2025,08-06-2025,Fracture,34019.04,176,Discharged
+P0444,Patient_0444,57,Male,ENT,Dr. Gupta,02-01-2025,10-01-2025,Skin Allergy,15986.73,123,Discharged
+P0445,Patient_0445,82,Female,Orthopedics,Dr. Shah,24-04-2025,,Ear Infection,3065.87,117,Admitted
+P0446,Patient_0446,27,Female,Pediatrics,Dr. Kumar,06-05-2025,11-05-2025,Asthma,17035.47,61,Discharged
+P0447,Patient_0447,59,Male,Pediatrics,Dr. Das,30-11-2025,05-12-2025,Diabetes,21921.96,23,Discharged
+P0448,Patient_0448,47,Male,Dermatology,Dr. Thomas,16-07-2025,27-07-2025,Hypertension,32265.85,139,Discharged
+P0449,Patient_0449,54,Male,ENT,Dr. Gupta,03-08-2025,17-08-2025,Fracture,14253.71,86,Discharged
+P0450,Patient_0450,90,Female,ENT,Dr. Bose,21-07-2025,,Diabetes,9378.55,10,Admitted
+P0451,Patient_0451,69,Female,Neurology,Dr. Iyer,21-11-2025,03-12-2025,Fracture,21425.07,75,Discharged
+P0452,Patient_0452,80,Female,Orthopedics,Dr. Shah,23-09-2025,25-09-2025,Ear Infection,33009.43,26,Discharged
+P0453,Patient_0453,20,Male,Neurology,Dr. Khan,22-10-2025,02-11-2025,Asthma,34941.98,151,Discharged
+P0454,Patient_0454,22,Male,Pediatrics,Dr. Das,18-11-2025,02-12-2025,Skin Allergy,28401.17,77,Discharged
+P0455,Patient_0455,59,Female,Cardiology,Dr. Mehta,18-12-2025,24-12-2025,Viral Fever,9117.04,87,Discharged
+P0456,Patient_0456,22,Male,Neurology,Dr. Iyer,23-09-2025,,Viral Fever,10530.32,26,Admitted
+P0457,Patient_0457,28,Male,Pediatrics,Dr. Kumar,08-04-2025,22-04-2025,Viral Fever,29354.84,53,Discharged
+P0458,Patient_0458,36,Male,Cardiology,Dr. Rao,13-06-2025,,Asthma,9832.76,36,Admitted
+P0459,Patient_0459,27,Female,Dermatology,Dr. Thomas,25-06-2025,01-07-2025,Migraine,44557.82,89,Discharged
+P0460,Patient_0460,73,Male,ENT,Dr. Gupta,28-09-2025,02-10-2025,Migraine,29677.97,21,Discharged
+P0461,Patient_0461,40,Male,Orthopedics,Dr. Reddy,10-02-2025,20-02-2025,Viral Fever,43934.77,51,Discharged
+P0462,Patient_0462,43,Female,ENT,Dr. Gupta,13-08-2025,22-08-2025,Ear Infection,18065.61,66,Discharged
+P0463,Patient_0463,48,Male,Neurology,Dr. Iyer,10-06-2025,21-06-2025,Diabetes,40351.97,23,Discharged
+P0464,Patient_0464,3,Female,Pediatrics,Dr. Das,15-11-2025,28-11-2025,Hypertension,13041.18,95,Discharged
+P0465,Patient_0465,81,Male,Dermatology,Dr. Nair,21-09-2025,24-09-2025,Asthma,40086.08,43,Discharged
+P0466,Patient_0466,9,Female,Cardiology,Dr. Mehta,11-10-2025,,Migraine,22990.1,62,Admitted
+P0467,Patient_0467,40,Female,Orthopedics,Dr. Shah,03-05-2025,15-05-2025,Fracture,7647.19,83,Discharged
+P0468,Patient_0468,11,Female,Pediatrics,Dr. Kumar,18-01-2025,20-01-2025,Viral Fever,15401.78,139,Discharged
+P0469,Patient_0469,79,Male,General Medicine,Dr. Singh,29-12-2025,04-01-2026,Migraine,20778.72,125,Discharged
+P0470,Patient_0470,29,Male,Cardiology,Dr. Rao,12-04-2025,18-04-2025,Diabetes,47155.3,113,Discharged
+P0471,Patient_0471,69,Male,ENT,Dr. Gupta,25-03-2025,28-03-2025,Fracture,12872.87,60,Discharged
+P0472,Patient_0472,63,Female,Neurology,Dr. Iyer,23-01-2025,01-02-2025,Ear Infection,39570,59,Discharged
+P0473,Patient_0473,36,Female,Dermatology,Dr. Thomas,01-02-2025,,Hypertension,25528.89,43,Admitted
+P0474,Patient_0474,35,Male,Cardiology,Dr. Mehta,01-08-2025,14-08-2025,Hypertension,43011.43,174,Discharged
+P0475,Patient_0475,30,Male,ENT,Dr. Bose,17-03-2025,24-03-2025,Asthma,15149.17,169,Discharged
+P0476,Patient_0476,23,Male,ENT,Dr. Bose,21-05-2025,04-06-2025,Skin Allergy,598.61,138,Discharged
+P0477,Patient_0477,33,Female,Pediatrics,Dr. Kumar,18-01-2025,01-02-2025,Asthma,8704.53,174,Discharged
+P0478,Patient_0478,36,Female,Orthopedics,Dr. Reddy,02-05-2025,12-05-2025,Diabetes,30583.76,171,Discharged
+P0479,Patient_0479,15,Female,ENT,Dr. Gupta,16-02-2025,22-02-2025,Ear Infection,31006.87,141,Discharged
+P0480,Patient_0480,67,Female,ENT,Dr. Gupta,16-10-2025,30-10-2025,Skin Allergy,37802.93,161,Discharged
+P0481,Patient_0481,1,Female,Neurology,Dr. Khan,20-12-2025,23-12-2025,Ear Infection,47283.15,52,Discharged
+P0482,Patient_0482,88,Female,Cardiology,Dr. Rao,02-09-2025,15-09-2025,Skin Allergy,6157.15,30,Discharged
+P0483,Patient_0483,53,Male,Cardiology,Dr. Rao,07-01-2025,17-01-2025,Asthma,39741.53,29,Discharged
+P0484,Patient_0484,32,Female,Orthopedics,Dr. Shah,10-09-2025,13-09-2025,Ear Infection,993.95,160,Discharged
+P0485,Patient_0485,86,Female,Cardiology,Dr. Rao,30-04-2025,08-05-2025,Migraine,6805.63,122,Discharged
+P0486,Patient_0486,19,Female,Cardiology,Dr. Rao,18-07-2025,01-08-2025,Viral Fever,24475.05,143,Discharged
+P0487,Patient_0487,51,Female,General Medicine,Dr. Patel,30-01-2025,08-02-2025,Diabetes,3815.19,26,Discharged
+P0488,Patient_0488,79,Female,Dermatology,Dr. Thomas,23-07-2025,01-08-2025,Hypertension,49094.51,86,Discharged
+P0489,Patient_0489,20,Female,Neurology,Dr. Khan,29-11-2025,,Migraine,2620.46,71,Admitted
+P0490,Patient_0490,40,Male,Orthopedics,Dr. Reddy,03-01-2025,09-01-2025,Asthma,19036.78,64,Discharged
+P0491,Patient_0491,30,Male,Pediatrics,Dr. Das,27-11-2025,07-12-2025,Asthma,42195.11,141,Discharged
+P0492,Patient_0492,79,Female,Pediatrics,Dr. Kumar,08-06-2025,20-06-2025,Fracture,38442.49,62,Discharged
+P0493,Patient_0493,81,Male,General Medicine,Dr. Singh,14-11-2025,21-11-2025,Migraine,31213.45,33,Discharged
+P0494,Patient_0494,6,Male,Orthopedics,Dr. Shah,12-03-2025,24-03-2025,Hypertension,13282.44,135,Discharged
+P0495,Patient_0495,86,Female,General Medicine,Dr. Patel,05-03-2025,,Fracture,23959.1,17,Admitted
+P0496,Patient_0496,57,Female,Orthopedics,Dr. Reddy,23-02-2025,03-03-2025,Migraine,43144.93,142,Discharged
+P0497,Patient_0497,50,Female,Pediatrics,Dr. Kumar,26-07-2025,27-07-2025,Diabetes,22813.43,66,Discharged
+P0498,Patient_0498,67,Female,Cardiology,Dr. Rao,03-03-2025,09-03-2025,Asthma,11639.57,177,Discharged
+P0499,Patient_0499,7,Female,Pediatrics,Dr. Das,20-04-2025,03-05-2025,Skin Allergy,38951.13,136,Discharged
+P0500,Patient_0500,84,Female,ENT,Dr. Bose,22-11-2025,30-11-2025,Fracture,11252.93,169,Discharged
+P0501,Patient_0501,35,Male,ENT,Dr. Bose,22-01-2025,28-01-2025,Fracture,2429.48,180,Discharged
+P0502,Patient_0502,29,Male,Dermatology,Dr. Thomas,05-08-2025,13-08-2025,Viral Fever,41358.08,6,Discharged
+P0503,Patient_0503,48,Male,Orthopedics,Dr. Shah,01-07-2025,14-07-2025,Fracture,16668.64,35,Discharged
+P0504,Patient_0504,35,Male,Orthopedics,Dr. Reddy,02-03-2025,12-03-2025,Ear Infection,20853.98,117,Discharged
+P0505,Patient_0505,75,Female,Orthopedics,Dr. Reddy,06-07-2025,11-07-2025,Fracture,32889.93,39,Discharged
+P0506,Patient_0506,49,Female,Dermatology,Dr. Thomas,15-06-2025,,Ear Infection,7065.91,103,Admitted
+P0507,Patient_0507,10,Male,Orthopedics,Dr. Reddy,27-07-2025,01-08-2025,Fracture,49538.62,131,Discharged
+P0508,Patient_0508,43,Male,Orthopedics,Dr. Shah,20-06-2025,22-06-2025,Ear Infection,30044.17,156,Discharged
+P0509,Patient_0509,69,Male,Orthopedics,Dr. Reddy,20-04-2025,22-04-2025,Viral Fever,49783.74,16,Discharged
+P0510,Patient_0510,38,Male,Neurology,Dr. Iyer,03-09-2025,04-09-2025,Migraine,47485.43,150,Discharged
+P0511,Patient_0511,87,Male,Orthopedics,Dr. Reddy,24-02-2025,02-03-2025,Fracture,25267.79,173,Discharged
+P0512,Patient_0512,22,Male,Orthopedics,Dr. Reddy,11-12-2025,20-12-2025,Ear Infection,40607.8,147,Discharged
+P0513,Patient_0513,46,Female,Pediatrics,Dr. Das,02-08-2025,04-08-2025,Fracture,34427.07,165,Discharged
+P0514,Patient_0514,40,Female,ENT,Dr. Gupta,28-02-2025,11-03-2025,Asthma,45555.55,160,Discharged
+P0515,Patient_0515,37,Male,Neurology,Dr. Iyer,04-04-2025,17-04-2025,Diabetes,46104.72,30,Discharged
+P0516,Patient_0516,20,Female,Orthopedics,Dr. Reddy,30-12-2025,07-01-2026,Ear Infection,11924.34,132,Discharged
+P0517,Patient_0517,62,Male,Pediatrics,Dr. Kumar,26-04-2025,,Ear Infection,43218.34,180,Admitted
+P0518,Patient_0518,73,Male,Orthopedics,Dr. Reddy,30-06-2025,07-07-2025,Fracture,11203.24,123,Discharged
+P0519,Patient_0519,20,Female,Cardiology,Dr. Rao,21-09-2025,26-09-2025,Viral Fever,48779.49,21,Discharged
+P0520,Patient_0520,11,Female,Neurology,Dr. Iyer,16-12-2025,29-12-2025,Skin Allergy,10934.26,38,Discharged
+P0521,Patient_0521,10,Female,Orthopedics,Dr. Shah,03-10-2025,05-10-2025,Skin Allergy,7790.14,135,Discharged
+P0522,Patient_0522,40,Female,General Medicine,Dr. Patel,06-05-2025,,Skin Allergy,40015.51,114,Admitted
+P0523,Patient_0523,39,Female,General Medicine,Dr. Singh,16-12-2025,24-12-2025,Fracture,33862.71,40,Discharged
+P0524,Patient_0524,82,Female,General Medicine,Dr. Patel,09-10-2025,,Skin Allergy,49343.09,124,Admitted
+P0525,Patient_0525,11,Female,ENT,Dr. Gupta,05-10-2025,07-10-2025,Ear Infection,8221.05,14,Discharged
+P0526,Patient_0526,62,Male,Dermatology,Dr. Nair,21-12-2025,02-01-2026,Hypertension,23249.41,61,Discharged
+P0527,Patient_0527,9,Female,ENT,Dr. Bose,16-04-2025,21-04-2025,Hypertension,28927.23,119,Discharged
+P0528,Patient_0528,81,Female,Pediatrics,Dr. Kumar,16-04-2025,23-04-2025,Ear Infection,18887.63,86,Discharged
+P0529,Patient_0529,44,Female,General Medicine,Dr. Singh,27-07-2025,05-08-2025,Fracture,18389.49,52,Discharged
+P0530,Patient_0530,62,Female,Neurology,Dr. Khan,22-10-2025,26-10-2025,Viral Fever,47596.52,138,Discharged
+P0531,Patient_0531,14,Male,Orthopedics,Dr. Shah,18-03-2025,27-03-2025,Fracture,48526.65,76,Discharged
+P0532,Patient_0532,38,Female,Cardiology,Dr. Mehta,29-11-2025,10-12-2025,Viral Fever,14292.83,160,Discharged
+P0533,Patient_0533,22,Female,Orthopedics,Dr. Reddy,25-08-2025,31-08-2025,Asthma,48511.36,76,Discharged
+P0534,Patient_0534,10,Male,Dermatology,Dr. Thomas,04-07-2025,10-07-2025,Migraine,17205.28,63,Discharged
+P0535,Patient_0535,89,Male,ENT,Dr. Bose,15-12-2025,20-12-2025,Skin Allergy,11301.27,88,Discharged
+P0536,Patient_0536,49,Female,ENT,Dr. Gupta,13-01-2025,26-01-2025,Viral Fever,11986.76,168,Discharged
+P0537,Patient_0537,23,Female,Cardiology,Dr. Mehta,30-09-2025,08-10-2025,Ear Infection,46263.86,115,Discharged
+P0538,Patient_0538,28,Male,Orthopedics,Dr. Reddy,26-09-2025,03-10-2025,Ear Infection,30955.06,149,Discharged
+P0539,Patient_0539,82,Male,Dermatology,Dr. Nair,25-12-2025,07-01-2026,Viral Fever,38263.22,116,Discharged
+P0540,Patient_0540,15,Male,ENT,Dr. Gupta,03-12-2025,11-12-2025,Diabetes,38790.86,57,Discharged
+P0541,Patient_0541,52,Male,ENT,Dr. Gupta,29-06-2025,13-07-2025,Skin Allergy,8453.64,79,Discharged
+P0542,Patient_0542,12,Male,Neurology,Dr. Khan,27-07-2025,05-08-2025,Asthma,45790.81,140,Discharged
+P0543,Patient_0543,42,Female,Orthopedics,Dr. Reddy,09-07-2025,21-07-2025,Migraine,28639.01,99,Discharged
+P0544,Patient_0544,23,Female,Cardiology,Dr. Mehta,09-08-2025,14-08-2025,Asthma,3775.18,169,Discharged
+P0545,Patient_0545,49,Male,General Medicine,Dr. Singh,11-07-2025,14-07-2025,Migraine,14979.56,153,Discharged
+P0546,Patient_0546,28,Male,Orthopedics,Dr. Reddy,04-03-2025,,Asthma,34085.75,32,Admitted
+P0547,Patient_0547,68,Female,Neurology,Dr. Iyer,07-02-2025,14-02-2025,Hypertension,14439.99,62,Discharged
+P0548,Patient_0548,60,Female,General Medicine,Dr. Singh,04-11-2025,14-11-2025,Diabetes,14267.39,108,Discharged
+P0549,Patient_0549,48,Female,Orthopedics,Dr. Reddy,11-10-2025,12-10-2025,Skin Allergy,49249.86,118,Discharged
+P0550,Patient_0550,88,Male,Pediatrics,Dr. Das,17-05-2025,25-05-2025,Viral Fever,22612.37,38,Discharged
+P0551,Patient_0551,73,Female,Orthopedics,Dr. Shah,07-09-2025,15-09-2025,Ear Infection,14015.51,71,Discharged
+P0552,Patient_0552,15,Male,General Medicine,Dr. Patel,14-07-2025,,Hypertension,33344.42,30,Admitted
+P0553,Patient_0553,84,Female,ENT,Dr. Bose,11-06-2025,,Fracture,16036.96,116,Admitted
+P0554,Patient_0554,3,Female,Cardiology,Dr. Rao,03-09-2025,12-09-2025,Hypertension,43225.21,120,Discharged
+P0555,Patient_0555,52,Male,Dermatology,Dr. Thomas,21-10-2025,03-11-2025,Hypertension,8638.07,125,Discharged
+P0556,Patient_0556,47,Male,Neurology,Dr. Iyer,11-03-2025,12-03-2025,Migraine,46611.97,108,Discharged
+P0557,Patient_0557,10,Male,ENT,Dr. Gupta,11-07-2025,14-07-2025,Hypertension,4595.33,65,Discharged
+P0558,Patient_0558,56,Male,General Medicine,Dr. Singh,25-08-2025,30-08-2025,Asthma,11127.45,77,Discharged
+P0559,Patient_0559,60,Male,Orthopedics,Dr. Shah,28-08-2025,30-08-2025,Migraine,26848.45,80,Discharged
+P0560,Patient_0560,63,Female,ENT,Dr. Bose,31-03-2025,13-04-2025,Viral Fever,41027.64,126,Discharged
+P0561,Patient_0561,34,Male,Dermatology,Dr. Nair,13-04-2025,23-04-2025,Fracture,1848.88,133,Discharged
+P0562,Patient_0562,1,Male,ENT,Dr. Bose,05-10-2025,,Skin Allergy,34593.75,174,Admitted
+P0563,Patient_0563,80,Female,General Medicine,Dr. Patel,01-12-2025,02-12-2025,Skin Allergy,3063.4,94,Discharged
+P0564,Patient_0564,78,Male,General Medicine,Dr. Patel,25-05-2025,31-05-2025,Migraine,11451.32,76,Discharged
+P0565,Patient_0565,13,Male,General Medicine,Dr. Singh,23-05-2025,29-05-2025,Viral Fever,10610.21,64,Discharged
+P0566,Patient_0566,23,Male,Dermatology,Dr. Thomas,16-07-2025,22-07-2025,Diabetes,46886.89,24,Discharged
+P0567,Patient_0567,18,Female,Dermatology,Dr. Nair,17-07-2025,28-07-2025,Hypertension,35880.29,17,Discharged
+P0568,Patient_0568,63,Male,ENT,Dr. Bose,13-02-2025,20-02-2025,Fracture,34820.09,167,Discharged
+P0569,Patient_0569,48,Female,Orthopedics,Dr. Shah,10-04-2025,13-04-2025,Ear Infection,30785.64,149,Discharged
+P0570,Patient_0570,32,Female,ENT,Dr. Bose,29-12-2025,31-12-2025,Asthma,33953.23,146,Discharged
+P0571,Patient_0571,59,Female,General Medicine,Dr. Patel,27-08-2025,10-09-2025,Ear Infection,2574.8,177,Discharged
+P0572,Patient_0572,3,Female,Neurology,Dr. Iyer,11-10-2025,24-10-2025,Ear Infection,48449.39,163,Discharged
+P0573,Patient_0573,57,Female,Cardiology,Dr. Rao,14-02-2025,,Asthma,37743.7,150,Admitted
+P0574,Patient_0574,60,Female,Neurology,Dr. Khan,16-07-2025,21-07-2025,Asthma,7748.59,98,Discharged
+P0575,Patient_0575,4,Male,Dermatology,Dr. Nair,02-05-2025,15-05-2025,Asthma,12932.88,150,Discharged
+P0576,Patient_0576,84,Female,ENT,Dr. Gupta,06-04-2025,15-04-2025,Ear Infection,2443.84,71,Discharged
+P0577,Patient_0577,4,Male,Neurology,Dr. Iyer,19-05-2025,,Hypertension,36554.36,137,Admitted
+P0578,Patient_0578,22,Female,Dermatology,Dr. Nair,18-10-2025,24-10-2025,Migraine,22992.96,7,Discharged
+P0579,Patient_0579,18,Male,Cardiology,Dr. Rao,12-11-2025,24-11-2025,Hypertension,10305.73,87,Discharged
+P0580,Patient_0580,87,Female,General Medicine,Dr. Singh,24-06-2025,29-06-2025,Fracture,6959.81,116,Discharged
+P0581,Patient_0581,58,Female,ENT,Dr. Bose,25-01-2025,,Skin Allergy,1321.33,82,Admitted
+P0582,Patient_0582,75,Male,Orthopedics,Dr. Reddy,26-04-2025,28-04-2025,Viral Fever,47438.45,139,Discharged
+P0583,Patient_0583,76,Male,ENT,Dr. Gupta,28-07-2025,11-08-2025,Diabetes,3005.81,79,Discharged
+P0584,Patient_0584,59,Female,Cardiology,Dr. Mehta,31-08-2025,02-09-2025,Asthma,39189.97,179,Discharged
+P0585,Patient_0585,77,Female,ENT,Dr. Bose,31-10-2025,10-11-2025,Asthma,27437.83,63,Discharged
+P0586,Patient_0586,46,Male,Orthopedics,Dr. Shah,10-10-2025,,Fracture,21593,47,Admitted
+P0587,Patient_0587,36,Male,Cardiology,Dr. Mehta,04-03-2025,17-03-2025,Viral Fever,4950.85,40,Discharged
+P0588,Patient_0588,30,Male,Pediatrics,Dr. Das,28-04-2025,11-05-2025,Asthma,37747.18,128,Discharged
+P0589,Patient_0589,47,Female,General Medicine,Dr. Patel,20-10-2025,02-11-2025,Migraine,11204.4,25,Discharged
+P0590,Patient_0590,20,Male,General Medicine,Dr. Patel,27-01-2025,03-02-2025,Skin Allergy,18373.2,154,Discharged
+P0591,Patient_0591,87,Female,Neurology,Dr. Khan,22-12-2025,05-01-2026,Migraine,32254.47,104,Discharged
+P0592,Patient_0592,73,Male,Dermatology,Dr. Nair,29-06-2025,03-07-2025,Migraine,32581.2,120,Discharged
+P0593,Patient_0593,32,Female,ENT,Dr. Gupta,01-12-2025,10-12-2025,Diabetes,2742.08,91,Discharged
+P0594,Patient_0594,68,Male,Dermatology,Dr. Thomas,16-03-2025,21-03-2025,Diabetes,1986.06,141,Discharged
+P0595,Patient_0595,31,Female,Neurology,Dr. Khan,05-04-2025,12-04-2025,Hypertension,25600.58,163,Discharged
+P0596,Patient_0596,59,Female,Orthopedics,Dr. Shah,05-04-2025,10-04-2025,Diabetes,31129.22,21,Discharged
+P0597,Patient_0597,11,Male,Dermatology,Dr. Nair,02-09-2025,13-09-2025,Fracture,30358.01,115,Discharged
+P0598,Patient_0598,65,Male,Neurology,Dr. Iyer,05-04-2025,,Viral Fever,38385.49,134,Admitted
+P0599,Patient_0599,26,Male,Neurology,Dr. Iyer,07-10-2025,11-10-2025,Diabetes,33855.03,16,Discharged
+P0600,Patient_0600,49,Female,Orthopedics,Dr. Shah,10-10-2025,,Fracture,566.64,88,Admitted
+P0601,Patient_0601,10,Female,Dermatology,Dr. Thomas,11-10-2025,20-10-2025,Ear Infection,16529.07,109,Discharged
+P0602,Patient_0602,22,Male,Dermatology,Dr. Thomas,11-02-2025,16-02-2025,Diabetes,2727.34,45,Discharged
+P0603,Patient_0603,12,Female,Neurology,Dr. Khan,09-06-2025,19-06-2025,Fracture,1878.27,14,Discharged
+P0604,Patient_0604,66,Male,Cardiology,Dr. Rao,14-08-2025,18-08-2025,Fracture,36350.6,159,Discharged
+P0605,Patient_0605,29,Male,Neurology,Dr. Iyer,08-06-2025,,Viral Fever,29055.62,129,Admitted
+P0606,Patient_0606,78,Male,ENT,Dr. Gupta,07-10-2025,12-10-2025,Ear Infection,17377.45,132,Discharged
+P0607,Patient_0607,36,Male,Neurology,Dr. Iyer,28-11-2025,04-12-2025,Asthma,26510.78,84,Discharged
+P0608,Patient_0608,33,Male,General Medicine,Dr. Patel,22-12-2025,30-12-2025,Fracture,47323.27,155,Discharged
+P0609,Patient_0609,21,Female,General Medicine,Dr. Singh,03-05-2025,,Asthma,22397.14,144,Admitted
+P0610,Patient_0610,46,Female,Cardiology,Dr. Rao,28-03-2025,11-04-2025,Fracture,46250.59,58,Discharged
+P0611,Patient_0611,27,Female,ENT,Dr. Bose,13-02-2025,15-02-2025,Ear Infection,14768.45,83,Discharged
+P0612,Patient_0612,17,Female,Orthopedics,Dr. Reddy,19-12-2025,24-12-2025,Asthma,1138.42,36,Discharged
+P0613,Patient_0613,73,Male,General Medicine,Dr. Patel,08-09-2025,12-09-2025,Skin Allergy,27669.2,26,Discharged
+P0614,Patient_0614,72,Male,Neurology,Dr. Khan,21-11-2025,03-12-2025,Fracture,7331.77,100,Discharged
+P0615,Patient_0615,54,Female,Orthopedics,Dr. Shah,23-02-2025,03-03-2025,Migraine,44620.25,131,Discharged
+P0616,Patient_0616,29,Female,Neurology,Dr. Iyer,21-04-2025,22-04-2025,Ear Infection,16104.35,165,Discharged
+P0617,Patient_0617,76,Female,Orthopedics,Dr. Reddy,07-07-2025,10-07-2025,Fracture,37796.87,8,Discharged
+P0618,Patient_0618,43,Male,Orthopedics,Dr. Reddy,02-10-2025,08-10-2025,Fracture,38491.19,56,Discharged
+P0619,Patient_0619,72,Female,ENT,Dr. Gupta,31-12-2025,06-01-2026,Diabetes,26416.4,119,Discharged
+P0620,Patient_0620,20,Female,Neurology,Dr. Khan,26-10-2025,08-11-2025,Ear Infection,5721.43,16,Discharged
+P0621,Patient_0621,11,Female,ENT,Dr. Gupta,24-09-2025,04-10-2025,Migraine,13953.43,138,Discharged
+P0622,Patient_0622,65,Male,Dermatology,Dr. Thomas,18-08-2025,19-08-2025,Ear Infection,29364.95,122,Discharged
+P0623,Patient_0623,68,Male,ENT,Dr. Gupta,20-09-2025,,Diabetes,38637.14,144,Admitted
+P0624,Patient_0624,53,Female,Orthopedics,Dr. Shah,20-02-2025,25-02-2025,Hypertension,48771.41,129,Discharged
+P0625,Patient_0625,4,Male,Dermatology,Dr. Thomas,23-02-2025,,Hypertension,33967.2,126,Admitted
+P0626,Patient_0626,45,Male,Orthopedics,Dr. Shah,14-12-2025,20-12-2025,Fracture,29196.69,61,Discharged
+P0627,Patient_0627,36,Female,Neurology,Dr. Iyer,23-02-2025,08-03-2025,Migraine,33076.06,21,Discharged
+P0628,Patient_0628,45,Male,Orthopedics,Dr. Shah,27-07-2025,10-08-2025,Ear Infection,49297.36,106,Discharged
+P0629,Patient_0629,38,Female,Neurology,Dr. Khan,16-02-2025,21-02-2025,Hypertension,47054.95,26,Discharged
+P0630,Patient_0630,10,Male,Cardiology,Dr. Rao,29-07-2025,30-07-2025,Ear Infection,29295.96,56,Discharged
+P0631,Patient_0631,34,Female,Cardiology,Dr. Rao,01-01-2025,13-01-2025,Fracture,10837.13,8,Discharged
+P0632,Patient_0632,61,Male,Cardiology,Dr. Mehta,12-03-2025,26-03-2025,Viral Fever,13085.93,40,Discharged
+P0633,Patient_0633,32,Female,Neurology,Dr. Khan,01-09-2025,12-09-2025,Diabetes,9018.26,161,Discharged
+P0634,Patient_0634,4,Male,Orthopedics,Dr. Reddy,16-02-2025,27-02-2025,Skin Allergy,47008.65,180,Discharged
+P0635,Patient_0635,75,Female,ENT,Dr. Gupta,12-05-2025,26-05-2025,Fracture,41518.32,22,Discharged
+P0636,Patient_0636,58,Female,Neurology,Dr. Khan,30-06-2025,07-07-2025,Diabetes,9269.1,74,Discharged
+P0637,Patient_0637,18,Male,Pediatrics,Dr. Das,19-07-2025,27-07-2025,Viral Fever,1019.44,174,Discharged
+P0638,Patient_0638,27,Male,Cardiology,Dr. Rao,17-08-2025,,Asthma,4763.54,33,Admitted
+P0639,Patient_0639,2,Female,Cardiology,Dr. Rao,23-08-2025,06-09-2025,Viral Fever,6264.72,22,Discharged
+P0640,Patient_0640,38,Male,Orthopedics,Dr. Shah,15-05-2025,26-05-2025,Hypertension,41850.94,99,Discharged
+P0641,Patient_0641,68,Male,Neurology,Dr. Iyer,11-01-2025,15-01-2025,Viral Fever,3871.4,176,Discharged
+P0642,Patient_0642,57,Male,ENT,Dr. Bose,14-05-2025,24-05-2025,Migraine,47918.32,146,Discharged
+P0643,Patient_0643,49,Male,ENT,Dr. Gupta,12-08-2025,24-08-2025,Viral Fever,41070.67,46,Discharged
+P0644,Patient_0644,15,Male,General Medicine,Dr. Singh,26-11-2025,07-12-2025,Migraine,8586.65,87,Discharged
+P0645,Patient_0645,6,Female,Neurology,Dr. Khan,14-12-2025,27-12-2025,Asthma,25829.52,151,Discharged
+P0646,Patient_0646,47,Female,Orthopedics,Dr. Reddy,08-01-2025,15-01-2025,Viral Fever,1777.56,140,Discharged
+P0647,Patient_0647,9,Female,ENT,Dr. Gupta,16-01-2025,,Viral Fever,6120.26,75,Admitted
+P0648,Patient_0648,22,Female,ENT,Dr. Bose,23-11-2025,29-11-2025,Viral Fever,22834.06,14,Discharged
+P0649,Patient_0649,89,Female,Orthopedics,Dr. Shah,27-07-2025,10-08-2025,Hypertension,6783.75,158,Discharged
+P0650,Patient_0650,23,Male,Dermatology,Dr. Thomas,30-11-2025,09-12-2025,Skin Allergy,36574.92,29,Discharged
+P0651,Patient_0651,28,Female,Neurology,Dr. Khan,09-07-2025,22-07-2025,Fracture,8908.69,96,Discharged
+P0652,Patient_0652,9,Female,Orthopedics,Dr. Shah,25-02-2025,08-03-2025,Fracture,29191.15,72,Discharged
+P0653,Patient_0653,26,Female,Dermatology,Dr. Thomas,06-09-2025,08-09-2025,Ear Infection,48176.37,98,Discharged
+P0654,Patient_0654,82,Male,General Medicine,Dr. Patel,26-09-2025,01-10-2025,Diabetes,29591,49,Discharged
+P0655,Patient_0655,55,Male,Neurology,Dr. Khan,24-06-2025,06-07-2025,Migraine,16583.68,30,Discharged
+P0656,Patient_0656,88,Male,Dermatology,Dr. Nair,14-01-2025,20-01-2025,Migraine,37114.3,155,Discharged
+P0657,Patient_0657,60,Male,Dermatology,Dr. Nair,02-10-2025,04-10-2025,Migraine,26333.27,130,Discharged
+P0658,Patient_0658,40,Female,Cardiology,Dr. Mehta,06-02-2025,,Viral Fever,31121.21,58,Admitted
+P0659,Patient_0659,60,Male,Dermatology,Dr. Thomas,16-01-2025,28-01-2025,Ear Infection,8357.47,89,Discharged
+P0660,Patient_0660,65,Female,Neurology,Dr. Khan,20-08-2025,,Migraine,33626.34,175,Admitted
+P0661,Patient_0661,18,Male,Orthopedics,Dr. Reddy,18-12-2025,,Hypertension,32967.21,107,Admitted
+P0662,Patient_0662,88,Male,ENT,Dr. Bose,13-12-2025,26-12-2025,Ear Infection,13099.76,139,Discharged
+P0663,Patient_0663,9,Male,Neurology,Dr. Khan,06-12-2025,17-12-2025,Hypertension,39914.06,94,Discharged
+P0664,Patient_0664,17,Female,General Medicine,Dr. Singh,18-03-2025,19-03-2025,Diabetes,14765.13,45,Discharged
+P0665,Patient_0665,6,Male,Dermatology,Dr. Nair,27-11-2025,06-12-2025,Asthma,5681.46,7,Discharged
+P0666,Patient_0666,18,Female,ENT,Dr. Bose,21-12-2025,22-12-2025,Fracture,20664.59,39,Discharged
+P0667,Patient_0667,49,Female,Dermatology,Dr. Thomas,01-01-2025,05-01-2025,Migraine,29610.64,148,Discharged
+P0668,Patient_0668,25,Female,Neurology,Dr. Iyer,09-08-2025,12-08-2025,Migraine,13159.31,46,Discharged
+P0669,Patient_0669,18,Female,Orthopedics,Dr. Reddy,02-12-2025,14-12-2025,Viral Fever,29905.45,25,Discharged
+P0670,Patient_0670,39,Male,Neurology,Dr. Iyer,11-03-2025,20-03-2025,Diabetes,26144.84,22,Discharged
+P0671,Patient_0671,15,Female,Pediatrics,Dr. Kumar,29-03-2025,02-04-2025,Ear Infection,33609.39,141,Discharged
+P0672,Patient_0672,69,Male,Neurology,Dr. Khan,28-07-2025,31-07-2025,Fracture,40482.03,115,Discharged
+P0673,Patient_0673,74,Male,Neurology,Dr. Khan,03-04-2025,16-04-2025,Hypertension,44047.74,114,Discharged
+P0674,Patient_0674,42,Male,Cardiology,Dr. Mehta,27-04-2025,08-05-2025,Ear Infection,21105.01,41,Discharged
+P0675,Patient_0675,56,Female,Neurology,Dr. Khan,14-03-2025,18-03-2025,Skin Allergy,48839.77,89,Discharged
+P0676,Patient_0676,69,Male,ENT,Dr. Bose,06-06-2025,20-06-2025,Hypertension,8018.37,24,Discharged
+P0677,Patient_0677,25,Male,Pediatrics,Dr. Das,02-07-2025,03-07-2025,Skin Allergy,31784.95,123,Discharged
+P0678,Patient_0678,75,Female,Dermatology,Dr. Thomas,14-07-2025,24-07-2025,Ear Infection,31985.39,63,Discharged
+P0679,Patient_0679,15,Male,Pediatrics,Dr. Das,14-11-2025,22-11-2025,Skin Allergy,38377.09,18,Discharged
+P0680,Patient_0680,83,Male,Cardiology,Dr. Rao,24-12-2025,28-12-2025,Ear Infection,24565.6,76,Discharged
+P0681,Patient_0681,17,Male,Neurology,Dr. Khan,08-08-2025,12-08-2025,Viral Fever,43630.1,14,Discharged
+P0682,Patient_0682,18,Male,Neurology,Dr. Iyer,05-02-2025,,Viral Fever,16743.92,85,Admitted
+P0683,Patient_0683,28,Male,Dermatology,Dr. Nair,01-06-2025,12-06-2025,Asthma,754.41,94,Discharged
+P0684,Patient_0684,59,Female,General Medicine,Dr. Singh,23-02-2025,03-03-2025,Fracture,14827.32,63,Discharged
+P0685,Patient_0685,72,Female,ENT,Dr. Gupta,19-04-2025,20-04-2025,Fracture,31436.5,135,Discharged
+P0686,Patient_0686,1,Male,Dermatology,Dr. Thomas,25-08-2025,02-09-2025,Asthma,4863.53,91,Discharged
+P0687,Patient_0687,33,Female,Cardiology,Dr. Rao,03-05-2025,14-05-2025,Fracture,29102.48,131,Discharged
+P0688,Patient_0688,3,Female,Cardiology,Dr. Rao,15-08-2025,,Asthma,20410.07,18,Admitted
+P0689,Patient_0689,17,Female,ENT,Dr. Gupta,10-09-2025,23-09-2025,Fracture,6073.23,54,Discharged
+P0690,Patient_0690,70,Male,Dermatology,Dr. Nair,25-07-2025,27-07-2025,Diabetes,31753.11,12,Discharged
+P0691,Patient_0691,88,Female,ENT,Dr. Gupta,09-07-2025,22-07-2025,Viral Fever,7393.08,120,Discharged
+P0692,Patient_0692,79,Female,Cardiology,Dr. Mehta,26-09-2025,27-09-2025,Hypertension,8994.02,86,Discharged
+P0693,Patient_0693,14,Female,Dermatology,Dr. Nair,11-07-2025,24-07-2025,Asthma,23963.31,105,Discharged
+P0694,Patient_0694,84,Male,Dermatology,Dr. Nair,30-03-2025,07-04-2025,Viral Fever,40972.36,20,Discharged
+P0695,Patient_0695,80,Female,Neurology,Dr. Khan,02-05-2025,03-05-2025,Diabetes,46575.79,171,Discharged
+P0696,Patient_0696,89,Male,Neurology,Dr. Khan,16-12-2025,22-12-2025,Fracture,581.37,55,Discharged
+P0697,Patient_0697,42,Male,Cardiology,Dr. Mehta,14-06-2025,22-06-2025,Hypertension,27914.26,90,Discharged
+P0698,Patient_0698,38,Male,Dermatology,Dr. Thomas,05-10-2025,07-10-2025,Hypertension,36339.44,131,Discharged
+P0699,Patient_0699,82,Male,Cardiology,Dr. Rao,01-01-2025,09-01-2025,Migraine,31255.87,32,Discharged
+P0700,Patient_0700,70,Female,Neurology,Dr. Iyer,15-04-2025,22-04-2025,Diabetes,3164.61,110,Discharged
+P0701,Patient_0701,77,Male,Cardiology,Dr. Rao,13-01-2025,21-01-2025,Migraine,33941.55,174,Discharged
+P0702,Patient_0702,30,Female,Cardiology,Dr. Mehta,20-03-2025,22-03-2025,Diabetes,2366.04,75,Discharged
+P0703,Patient_0703,86,Female,Neurology,Dr. Khan,16-04-2025,23-04-2025,Fracture,49610.71,56,Discharged
+P0704,Patient_0704,78,Male,Neurology,Dr. Khan,29-12-2025,11-01-2026,Skin Allergy,20472.31,132,Discharged
+P0705,Patient_0705,24,Female,Pediatrics,Dr. Kumar,24-11-2025,,Skin Allergy,9762.65,67,Admitted
+P0706,Patient_0706,22,Male,Cardiology,Dr. Mehta,12-11-2025,15-11-2025,Asthma,24901.37,173,Discharged
+P0707,Patient_0707,18,Male,Neurology,Dr. Iyer,08-04-2025,,Hypertension,16074.13,114,Admitted
+P0708,Patient_0708,44,Female,Dermatology,Dr. Nair,25-02-2025,04-03-2025,Diabetes,9911.37,56,Discharged
+P0709,Patient_0709,1,Male,General Medicine,Dr. Singh,17-07-2025,22-07-2025,Viral Fever,7380.61,127,Discharged
+P0710,Patient_0710,65,Female,General Medicine,Dr. Patel,23-02-2025,03-03-2025,Ear Infection,45505.51,125,Discharged
+P0711,Patient_0711,71,Female,Orthopedics,Dr. Reddy,23-01-2025,30-01-2025,Diabetes,19164.17,82,Discharged
+P0712,Patient_0712,50,Male,ENT,Dr. Bose,06-04-2025,09-04-2025,Viral Fever,41576.15,154,Discharged
+P0713,Patient_0713,58,Female,Cardiology,Dr. Rao,06-12-2025,07-12-2025,Diabetes,11415.18,101,Discharged
+P0714,Patient_0714,79,Female,ENT,Dr. Bose,23-01-2025,02-02-2025,Diabetes,36868.07,40,Discharged
+P0715,Patient_0715,61,Female,General Medicine,Dr. Singh,24-02-2025,,Diabetes,5879.79,91,Admitted
+P0716,Patient_0716,35,Male,Dermatology,Dr. Nair,29-04-2025,13-05-2025,Skin Allergy,31846.53,101,Discharged
+P0717,Patient_0717,58,Female,Cardiology,Dr. Rao,18-06-2025,25-06-2025,Diabetes,46241.61,109,Discharged
+P0718,Patient_0718,6,Male,Cardiology,Dr. Mehta,02-03-2025,16-03-2025,Skin Allergy,41327.94,162,Discharged
+P0719,Patient_0719,74,Male,Pediatrics,Dr. Kumar,06-05-2025,18-05-2025,Skin Allergy,15344.93,60,Discharged
+P0720,Patient_0720,81,Female,Cardiology,Dr. Mehta,01-02-2025,15-02-2025,Migraine,40146.47,134,Discharged
+P0721,Patient_0721,15,Male,ENT,Dr. Bose,19-10-2025,,Fracture,1754.76,78,Admitted
+P0722,Patient_0722,41,Male,Cardiology,Dr. Mehta,11-04-2025,22-04-2025,Ear Infection,10749.33,101,Discharged
+P0723,Patient_0723,62,Female,Cardiology,Dr. Rao,04-08-2025,09-08-2025,Fracture,46339.95,121,Discharged
+P0724,Patient_0724,85,Male,Neurology,Dr. Iyer,04-04-2025,12-04-2025,Skin Allergy,14477.21,78,Discharged
+P0725,Patient_0725,45,Female,General Medicine,Dr. Singh,01-10-2025,11-10-2025,Hypertension,44566.71,161,Discharged
+P0726,Patient_0726,47,Male,ENT,Dr. Gupta,12-05-2025,14-05-2025,Hypertension,16045.17,159,Discharged
+P0727,Patient_0727,26,Male,ENT,Dr. Gupta,04-09-2025,07-09-2025,Diabetes,13456.68,86,Discharged
+P0728,Patient_0728,19,Male,General Medicine,Dr. Patel,11-05-2025,,Hypertension,21827.48,67,Admitted
+P0729,Patient_0729,72,Female,Orthopedics,Dr. Shah,29-12-2025,30-12-2025,Viral Fever,30268.51,50,Discharged
+P0730,Patient_0730,62,Male,Dermatology,Dr. Nair,22-12-2025,30-12-2025,Hypertension,20392.88,148,Discharged
+P0731,Patient_0731,6,Female,Neurology,Dr. Iyer,19-07-2025,01-08-2025,Ear Infection,33254.34,82,Discharged
+P0732,Patient_0732,33,Female,Orthopedics,Dr. Reddy,03-06-2025,13-06-2025,Viral Fever,19333.85,72,Discharged
+P0733,Patient_0733,49,Female,General Medicine,Dr. Patel,02-01-2025,16-01-2025,Fracture,27013.91,82,Discharged
+P0734,Patient_0734,28,Female,Dermatology,Dr. Thomas,08-04-2025,20-04-2025,Ear Infection,2443.62,91,Discharged
+P0735,Patient_0735,48,Female,ENT,Dr. Gupta,24-07-2025,31-07-2025,Fracture,42919.74,50,Discharged
+P0736,Patient_0736,78,Female,Orthopedics,Dr. Reddy,02-07-2025,14-07-2025,Diabetes,46867.87,138,Discharged
+P0737,Patient_0737,12,Female,General Medicine,Dr. Singh,11-07-2025,15-07-2025,Asthma,30066.96,55,Discharged
+P0738,Patient_0738,27,Male,ENT,Dr. Bose,17-02-2025,20-02-2025,Viral Fever,38951.52,73,Discharged
+P0739,Patient_0739,23,Male,Orthopedics,Dr. Reddy,23-05-2025,26-05-2025,Hypertension,31948.51,97,Discharged
+P0740,Patient_0740,21,Male,Dermatology,Dr. Nair,17-01-2025,27-01-2025,Asthma,42967.78,129,Discharged
+P0741,Patient_0741,10,Female,Orthopedics,Dr. Shah,29-04-2025,13-05-2025,Fracture,5089.38,38,Discharged
+P0742,Patient_0742,67,Female,Cardiology,Dr. Rao,10-01-2025,20-01-2025,Migraine,24372.56,107,Discharged
+P0743,Patient_0743,4,Female,Pediatrics,Dr. Kumar,20-12-2025,30-12-2025,Migraine,46168.89,85,Discharged
+P0744,Patient_0744,51,Male,Neurology,Dr. Khan,20-12-2025,26-12-2025,Hypertension,30322.22,77,Discharged
+P0745,Patient_0745,53,Female,Neurology,Dr. Iyer,08-01-2025,18-01-2025,Viral Fever,40356.13,12,Discharged
+P0746,Patient_0746,54,Female,Pediatrics,Dr. Kumar,28-12-2025,09-01-2026,Asthma,28129.47,54,Discharged
+P0747,Patient_0747,7,Male,Dermatology,Dr. Nair,16-06-2025,,Diabetes,36988.05,48,Admitted
+P0748,Patient_0748,6,Male,Dermatology,Dr. Nair,13-02-2025,,Diabetes,3623.77,55,Admitted
+P0749,Patient_0749,70,Male,Neurology,Dr. Khan,30-04-2025,08-05-2025,Asthma,23149.98,37,Discharged
+P0750,Patient_0750,76,Female,Orthopedics,Dr. Shah,18-01-2025,26-01-2025,Migraine,13139.99,174,Discharged
+P0751,Patient_0751,57,Female,Neurology,Dr. Iyer,09-10-2025,18-10-2025,Asthma,19452.72,35,Discharged
+P0752,Patient_0752,18,Male,ENT,Dr. Bose,20-08-2025,21-08-2025,Viral Fever,2476.17,39,Discharged
+P0753,Patient_0753,88,Female,Orthopedics,Dr. Reddy,03-09-2025,05-09-2025,Asthma,18656.52,142,Discharged
+P0754,Patient_0754,90,Female,ENT,Dr. Bose,26-06-2025,07-07-2025,Skin Allergy,14587.72,93,Discharged
+P0755,Patient_0755,19,Female,Pediatrics,Dr. Kumar,11-02-2025,14-02-2025,Migraine,14454.96,69,Discharged
+P0756,Patient_0756,8,Female,Pediatrics,Dr. Kumar,07-10-2025,09-10-2025,Ear Infection,30712.97,162,Discharged
+P0757,Patient_0757,90,Female,Dermatology,Dr. Nair,13-01-2025,16-01-2025,Diabetes,25979.74,80,Discharged
+P0758,Patient_0758,86,Female,Neurology,Dr. Iyer,18-04-2025,30-04-2025,Skin Allergy,34314.16,30,Discharged
+P0759,Patient_0759,40,Female,Neurology,Dr. Iyer,29-03-2025,10-04-2025,Hypertension,20617.62,145,Discharged
+P0760,Patient_0760,53,Female,General Medicine,Dr. Patel,26-11-2025,30-11-2025,Skin Allergy,10488.85,131,Discharged
+P0761,Patient_0761,15,Female,ENT,Dr. Gupta,09-02-2025,21-02-2025,Viral Fever,18963.49,136,Discharged
+P0762,Patient_0762,23,Male,Orthopedics,Dr. Reddy,18-04-2025,,Ear Infection,13000.25,172,Admitted
+P0763,Patient_0763,61,Male,General Medicine,Dr. Patel,31-05-2025,11-06-2025,Ear Infection,28488.09,57,Discharged
+P0764,Patient_0764,9,Female,Neurology,Dr. Khan,27-10-2025,08-11-2025,Asthma,31910.55,32,Discharged
+P0765,Patient_0765,77,Male,Orthopedics,Dr. Shah,16-07-2025,,Viral Fever,33992.55,82,Admitted
+P0766,Patient_0766,33,Male,Orthopedics,Dr. Shah,11-02-2025,17-02-2025,Hypertension,38383.16,55,Discharged
+P0767,Patient_0767,15,Male,Neurology,Dr. Khan,20-06-2025,29-06-2025,Migraine,12491.73,14,Discharged
+P0768,Patient_0768,36,Male,Pediatrics,Dr. Kumar,04-01-2025,06-01-2025,Fracture,12331.22,105,Discharged
+P0769,Patient_0769,43,Male,Orthopedics,Dr. Shah,09-01-2025,22-01-2025,Skin Allergy,32852.55,109,Discharged
+P0770,Patient_0770,45,Female,Dermatology,Dr. Nair,17-09-2025,30-09-2025,Fracture,11802.4,80,Discharged
+P0771,Patient_0771,39,Female,Pediatrics,Dr. Das,10-03-2025,12-03-2025,Hypertension,20299.16,95,Discharged
+P0772,Patient_0772,90,Male,Orthopedics,Dr. Shah,23-06-2025,03-07-2025,Asthma,39885.18,136,Discharged
+P0773,Patient_0773,87,Female,Cardiology,Dr. Rao,28-02-2025,09-03-2025,Ear Infection,6987.4,130,Discharged
+P0774,Patient_0774,43,Female,ENT,Dr. Bose,27-08-2025,04-09-2025,Ear Infection,23610.47,84,Discharged
+P0775,Patient_0775,30,Female,Cardiology,Dr. Rao,27-01-2025,,Asthma,34611.49,118,Admitted
+P0776,Patient_0776,76,Male,Cardiology,Dr. Rao,30-08-2025,06-09-2025,Ear Infection,36480.41,48,Discharged
+P0777,Patient_0777,84,Male,ENT,Dr. Bose,05-07-2025,12-07-2025,Fracture,15913.41,153,Discharged
+P0778,Patient_0778,19,Female,ENT,Dr. Bose,25-05-2025,27-05-2025,Diabetes,9195.77,168,Discharged
+P0779,Patient_0779,7,Male,Pediatrics,Dr. Das,04-11-2025,07-11-2025,Viral Fever,16970.11,38,Discharged
+P0780,Patient_0780,42,Male,Neurology,Dr. Khan,21-11-2025,,Skin Allergy,44611.43,142,Admitted
+P0781,Patient_0781,51,Male,Neurology,Dr. Iyer,24-12-2025,,Hypertension,36162.61,82,Admitted
+P0782,Patient_0782,17,Male,General Medicine,Dr. Patel,30-01-2025,04-02-2025,Hypertension,9845.3,56,Discharged
+P0783,Patient_0783,19,Female,General Medicine,Dr. Patel,23-10-2025,29-10-2025,Hypertension,6040.76,101,Discharged
+P0784,Patient_0784,10,Male,Dermatology,Dr. Thomas,09-08-2025,20-08-2025,Hypertension,44749.71,25,Discharged
+P0785,Patient_0785,20,Female,Pediatrics,Dr. Das,07-05-2025,,Hypertension,47964.16,124,Admitted
+P0786,Patient_0786,19,Female,General Medicine,Dr. Singh,18-01-2025,,Hypertension,29587.54,174,Admitted
+P0787,Patient_0787,25,Male,General Medicine,Dr. Singh,15-08-2025,24-08-2025,Asthma,3663.1,176,Discharged
+P0788,Patient_0788,87,Female,General Medicine,Dr. Singh,20-12-2025,25-12-2025,Viral Fever,28757.27,91,Discharged
+P0789,Patient_0789,83,Female,Cardiology,Dr. Rao,03-12-2025,16-12-2025,Asthma,8491.66,46,Discharged
+P0790,Patient_0790,47,Female,Orthopedics,Dr. Reddy,03-10-2025,12-10-2025,Asthma,34798.99,21,Discharged
+P0791,Patient_0791,39,Female,General Medicine,Dr. Patel,03-09-2025,14-09-2025,Viral Fever,3257.49,157,Discharged
+P0792,Patient_0792,29,Male,General Medicine,Dr. Patel,07-06-2025,19-06-2025,Migraine,5635.94,73,Discharged
+P0793,Patient_0793,17,Female,Neurology,Dr. Iyer,26-02-2025,01-03-2025,Migraine,8937.89,133,Discharged
+P0794,Patient_0794,28,Female,ENT,Dr. Gupta,15-10-2025,27-10-2025,Viral Fever,25936.39,31,Discharged
+P0795,Patient_0795,85,Male,Orthopedics,Dr. Reddy,31-12-2025,12-01-2026,Hypertension,12181.83,127,Discharged
+P0796,Patient_0796,86,Female,Orthopedics,Dr. Shah,06-04-2025,20-04-2025,Asthma,4440.45,22,Discharged
+P0797,Patient_0797,44,Female,Orthopedics,Dr. Shah,16-06-2025,17-06-2025,Skin Allergy,36041.7,75,Discharged
+P0798,Patient_0798,73,Female,Pediatrics,Dr. Das,07-02-2025,18-02-2025,Skin Allergy,30180.06,86,Discharged
+P0799,Patient_0799,84,Female,General Medicine,Dr. Singh,08-08-2025,,Fracture,16389.35,154,Admitted
+P0800,Patient_0800,55,Female,ENT,Dr. Bose,06-10-2025,10-10-2025,Ear Infection,7378.97,139,Discharged
+P0801,Patient_0801,50,Female,Cardiology,Dr. Mehta,17-12-2025,,Fracture,48757.76,150,Admitted
+P0802,Patient_0802,17,Female,Neurology,Dr. Khan,15-03-2025,29-03-2025,Asthma,634.05,123,Discharged
+P0803,Patient_0803,58,Male,Neurology,Dr. Iyer,17-07-2025,19-07-2025,Diabetes,42160.29,82,Discharged
+P0804,Patient_0804,67,Male,Dermatology,Dr. Thomas,27-06-2025,02-07-2025,Asthma,47688.7,71,Discharged
+P0805,Patient_0805,7,Male,General Medicine,Dr. Patel,28-11-2025,11-12-2025,Diabetes,6719.35,92,Discharged
+P0806,Patient_0806,74,Male,Cardiology,Dr. Rao,21-02-2025,27-02-2025,Viral Fever,18650.6,28,Discharged
+P0807,Patient_0807,3,Female,Dermatology,Dr. Nair,04-01-2025,,Viral Fever,3867.85,58,Admitted
+P0808,Patient_0808,77,Female,Orthopedics,Dr. Shah,25-02-2025,09-03-2025,Asthma,1123.52,10,Discharged
+P0809,Patient_0809,2,Male,Cardiology,Dr. Rao,20-08-2025,21-08-2025,Fracture,11679.06,96,Discharged
+P0810,Patient_0810,60,Female,Orthopedics,Dr. Shah,22-01-2025,02-02-2025,Ear Infection,45532.31,107,Discharged
+P0811,Patient_0811,12,Male,ENT,Dr. Gupta,13-01-2025,22-01-2025,Diabetes,8239.93,44,Discharged
+P0812,Patient_0812,5,Female,Dermatology,Dr. Nair,02-12-2025,15-12-2025,Asthma,44505.53,142,Discharged
+P0813,Patient_0813,31,Male,Neurology,Dr. Khan,26-04-2025,28-04-2025,Skin Allergy,15174.02,74,Discharged
+P0814,Patient_0814,80,Male,Cardiology,Dr. Mehta,20-01-2025,29-01-2025,Skin Allergy,15248.77,49,Discharged
+P0815,Patient_0815,70,Female,Orthopedics,Dr. Shah,22-11-2025,05-12-2025,Ear Infection,38504.35,93,Discharged
+P0816,Patient_0816,37,Male,ENT,Dr. Gupta,09-09-2025,10-09-2025,Hypertension,23188.99,137,Discharged
+P0817,Patient_0817,37,Female,ENT,Dr. Bose,01-10-2025,07-10-2025,Skin Allergy,15178.61,83,Discharged
+P0818,Patient_0818,16,Female,Neurology,Dr. Iyer,03-05-2025,15-05-2025,Migraine,24682.85,6,Discharged
+P0819,Patient_0819,53,Male,Dermatology,Dr. Nair,18-06-2025,,Fracture,31489.71,95,Admitted
+P0820,Patient_0820,7,Female,Dermatology,Dr. Nair,10-11-2025,23-11-2025,Viral Fever,7109.94,57,Discharged
+P0821,Patient_0821,19,Male,ENT,Dr. Gupta,12-08-2025,22-08-2025,Viral Fever,42981.24,43,Discharged
+P0822,Patient_0822,11,Male,Pediatrics,Dr. Das,03-01-2025,11-01-2025,Diabetes,4210.52,25,Discharged
+P0823,Patient_0823,36,Male,ENT,Dr. Bose,11-08-2025,,Diabetes,44026.56,103,Admitted
+P0824,Patient_0824,25,Male,Orthopedics,Dr. Shah,08-06-2025,,Fracture,2477.42,55,Admitted
+P0825,Patient_0825,64,Female,Neurology,Dr. Khan,29-07-2025,12-08-2025,Hypertension,21631.29,163,Discharged
+P0826,Patient_0826,85,Male,Neurology,Dr. Khan,24-04-2025,06-05-2025,Asthma,45736.88,135,Discharged
+P0827,Patient_0827,90,Female,Neurology,Dr. Khan,06-08-2025,19-08-2025,Fracture,3326.17,9,Discharged
+P0828,Patient_0828,16,Male,Dermatology,Dr. Nair,28-09-2025,09-10-2025,Fracture,35928.93,17,Discharged
+P0829,Patient_0829,27,Female,ENT,Dr. Gupta,23-08-2025,28-08-2025,Diabetes,28851.65,106,Discharged
+P0830,Patient_0830,71,Female,Dermatology,Dr. Thomas,05-08-2025,16-08-2025,Viral Fever,13085.83,89,Discharged
+P0831,Patient_0831,9,Male,Pediatrics,Dr. Das,21-09-2025,01-10-2025,Diabetes,37779.38,84,Discharged
+P0832,Patient_0832,86,Male,Pediatrics,Dr. Kumar,25-03-2025,07-04-2025,Hypertension,42097.23,84,Discharged
+P0833,Patient_0833,73,Male,Dermatology,Dr. Nair,15-06-2025,,Migraine,14073.54,94,Admitted
+P0834,Patient_0834,72,Male,General Medicine,Dr. Singh,01-11-2025,12-11-2025,Viral Fever,44709.13,46,Discharged
+P0835,Patient_0835,66,Male,Pediatrics,Dr. Kumar,27-12-2025,07-01-2026,Viral Fever,31177.52,91,Discharged
+P0836,Patient_0836,6,Male,Neurology,Dr. Iyer,02-06-2025,08-06-2025,Asthma,38956.24,62,Discharged
+P0837,Patient_0837,22,Male,Neurology,Dr. Iyer,23-03-2025,30-03-2025,Skin Allergy,47540.2,69,Discharged
+P0838,Patient_0838,3,Female,Cardiology,Dr. Rao,28-07-2025,,Migraine,11277.58,49,Admitted
+P0839,Patient_0839,74,Male,Neurology,Dr. Iyer,29-11-2025,30-11-2025,Fracture,11503,20,Discharged
+P0840,Patient_0840,15,Male,Orthopedics,Dr. Shah,31-08-2025,,Migraine,41718.34,119,Admitted
+P0841,Patient_0841,10,Male,Pediatrics,Dr. Das,26-10-2025,31-10-2025,Diabetes,15093.45,63,Discharged
+P0842,Patient_0842,26,Male,ENT,Dr. Bose,16-09-2025,28-09-2025,Ear Infection,32999.85,131,Discharged
+P0843,Patient_0843,36,Female,ENT,Dr. Gupta,12-05-2025,16-05-2025,Viral Fever,15428.55,60,Discharged
+P0844,Patient_0844,55,Male,Orthopedics,Dr. Shah,22-04-2025,06-05-2025,Diabetes,25906.39,73,Discharged
+P0845,Patient_0845,53,Female,Orthopedics,Dr. Shah,22-01-2025,30-01-2025,Fracture,46224.7,173,Discharged
+P0846,Patient_0846,44,Male,Neurology,Dr. Khan,22-01-2025,24-01-2025,Skin Allergy,5587.03,94,Discharged
+P0847,Patient_0847,73,Male,General Medicine,Dr. Patel,30-09-2025,12-10-2025,Hypertension,8599,180,Discharged
+P0848,Patient_0848,58,Male,Dermatology,Dr. Nair,28-02-2025,,Fracture,14113.73,45,Admitted
+P0849,Patient_0849,4,Female,Orthopedics,Dr. Reddy,03-05-2025,08-05-2025,Skin Allergy,11278.56,16,Discharged
+P0850,Patient_0850,74,Male,Orthopedics,Dr. Reddy,03-12-2025,,Viral Fever,43799.81,141,Admitted
+P0851,Patient_0851,57,Male,Cardiology,Dr. Rao,10-04-2025,12-04-2025,Diabetes,36192.21,147,Discharged
+P0852,Patient_0852,4,Female,Dermatology,Dr. Thomas,30-04-2025,10-05-2025,Hypertension,5230.18,79,Discharged
+P0853,Patient_0853,45,Female,Dermatology,Dr. Thomas,24-04-2025,08-05-2025,Diabetes,13846.69,62,Discharged
+P0854,Patient_0854,78,Male,Cardiology,Dr. Mehta,09-11-2025,15-11-2025,Fracture,45832.81,48,Discharged
+P0855,Patient_0855,31,Male,Neurology,Dr. Khan,24-08-2025,29-08-2025,Diabetes,8604.58,130,Discharged
+P0856,Patient_0856,3,Female,Orthopedics,Dr. Reddy,30-01-2025,01-02-2025,Viral Fever,4875.65,158,Discharged
+P0857,Patient_0857,25,Male,Neurology,Dr. Khan,03-03-2025,06-03-2025,Skin Allergy,49315.75,59,Discharged
+P0858,Patient_0858,44,Female,ENT,Dr. Bose,10-05-2025,23-05-2025,Fracture,39432.03,100,Discharged
+P0859,Patient_0859,44,Female,Neurology,Dr. Iyer,29-11-2025,13-12-2025,Ear Infection,9111.2,166,Discharged
+P0860,Patient_0860,55,Male,General Medicine,Dr. Singh,13-10-2025,20-10-2025,Migraine,23989.41,130,Discharged
+P0861,Patient_0861,49,Female,General Medicine,Dr. Patel,17-07-2025,28-07-2025,Hypertension,35890.16,15,Discharged
+P0862,Patient_0862,52,Female,ENT,Dr. Gupta,20-12-2025,30-12-2025,Asthma,14218.65,118,Discharged
+P0863,Patient_0863,8,Female,Orthopedics,Dr. Reddy,12-09-2025,25-09-2025,Skin Allergy,48007.41,24,Discharged
+P0864,Patient_0864,72,Male,Cardiology,Dr. Rao,02-10-2025,07-10-2025,Migraine,1488.66,30,Discharged
+P0865,Patient_0865,42,Male,Orthopedics,Dr. Reddy,09-07-2025,12-07-2025,Fracture,36044.37,101,Discharged
+P0866,Patient_0866,12,Female,ENT,Dr. Bose,16-01-2025,23-01-2025,Diabetes,31587.51,30,Discharged
+P0867,Patient_0867,23,Male,General Medicine,Dr. Singh,22-01-2025,04-02-2025,Diabetes,10610.7,34,Discharged
+P0868,Patient_0868,26,Female,Neurology,Dr. Khan,24-05-2025,,Hypertension,28509.66,117,Admitted
+P0869,Patient_0869,88,Female,Dermatology,Dr. Nair,15-02-2025,17-02-2025,Hypertension,24872.17,78,Discharged
+P0870,Patient_0870,70,Female,Cardiology,Dr. Mehta,04-09-2025,18-09-2025,Asthma,47637.07,171,Discharged
+P0871,Patient_0871,23,Female,Pediatrics,Dr. Kumar,09-04-2025,23-04-2025,Ear Infection,5407.73,145,Discharged
+P0872,Patient_0872,9,Male,General Medicine,Dr. Patel,21-08-2025,31-08-2025,Diabetes,42729.84,55,Discharged
+P0873,Patient_0873,59,Female,Neurology,Dr. Khan,03-02-2025,06-02-2025,Ear Infection,31740.29,151,Discharged
+P0874,Patient_0874,76,Male,Orthopedics,Dr. Reddy,29-07-2025,05-08-2025,Migraine,14827.1,133,Discharged
+P0875,Patient_0875,77,Male,Orthopedics,Dr. Shah,02-04-2025,,Viral Fever,12790.23,180,Admitted
+P0876,Patient_0876,46,Male,Orthopedics,Dr. Reddy,22-12-2025,02-01-2026,Ear Infection,14423.59,64,Discharged
+P0877,Patient_0877,74,Male,ENT,Dr. Gupta,11-02-2025,20-02-2025,Ear Infection,17407.73,6,Discharged
+P0878,Patient_0878,26,Male,ENT,Dr. Bose,18-11-2025,24-11-2025,Diabetes,39609.12,29,Discharged
+P0879,Patient_0879,9,Female,Cardiology,Dr. Rao,19-11-2025,25-11-2025,Viral Fever,40641.29,153,Discharged
+P0880,Patient_0880,44,Female,Orthopedics,Dr. Shah,28-12-2025,08-01-2026,Viral Fever,33781.24,127,Discharged
+P0881,Patient_0881,76,Female,Neurology,Dr. Iyer,01-09-2025,04-09-2025,Asthma,40353.4,162,Discharged
+P0882,Patient_0882,66,Female,General Medicine,Dr. Singh,26-03-2025,06-04-2025,Hypertension,14040.33,178,Discharged
+P0883,Patient_0883,11,Male,General Medicine,Dr. Singh,25-04-2025,07-05-2025,Diabetes,35217.5,31,Discharged
+P0884,Patient_0884,58,Male,Orthopedics,Dr. Shah,02-01-2025,09-01-2025,Viral Fever,45207.94,24,Discharged
+P0885,Patient_0885,25,Female,ENT,Dr. Bose,13-11-2025,19-11-2025,Ear Infection,10904.5,173,Discharged
+P0886,Patient_0886,5,Male,Cardiology,Dr. Rao,19-11-2025,20-11-2025,Fracture,30585.03,61,Discharged
+P0887,Patient_0887,22,Male,Orthopedics,Dr. Reddy,18-10-2025,30-10-2025,Hypertension,40282.83,135,Discharged
+P0888,Patient_0888,88,Female,Pediatrics,Dr. Das,05-11-2025,09-11-2025,Hypertension,7057.3,20,Discharged
+P0889,Patient_0889,39,Male,Neurology,Dr. Iyer,28-11-2025,11-12-2025,Ear Infection,4990.68,116,Discharged
+P0890,Patient_0890,87,Female,ENT,Dr. Gupta,21-06-2025,30-06-2025,Viral Fever,48061.06,19,Discharged
+P0891,Patient_0891,41,Female,Pediatrics,Dr. Das,15-11-2025,20-11-2025,Diabetes,6776.69,11,Discharged
+P0892,Patient_0892,16,Male,Pediatrics,Dr. Das,31-03-2025,05-04-2025,Diabetes,35167.22,155,Discharged
+P0893,Patient_0893,21,Male,General Medicine,Dr. Singh,27-09-2025,28-09-2025,Hypertension,18393.61,146,Discharged
+P0894,Patient_0894,56,Male,General Medicine,Dr. Patel,03-10-2025,17-10-2025,Skin Allergy,17261.26,37,Discharged
+P0895,Patient_0895,61,Female,ENT,Dr. Bose,18-01-2025,27-01-2025,Migraine,12297.69,124,Discharged
+P0896,Patient_0896,74,Female,General Medicine,Dr. Patel,03-02-2025,07-02-2025,Viral Fever,5760.16,148,Discharged
+P0897,Patient_0897,80,Male,Neurology,Dr. Iyer,10-09-2025,24-09-2025,Migraine,27433.38,172,Discharged
+P0898,Patient_0898,50,Male,Dermatology,Dr. Thomas,12-01-2025,15-01-2025,Ear Infection,13282.23,45,Discharged
+P0899,Patient_0899,9,Female,Dermatology,Dr. Nair,10-10-2025,14-10-2025,Viral Fever,12259.22,107,Discharged
+P0900,Patient_0900,45,Female,Cardiology,Dr. Rao,24-02-2025,,Skin Allergy,23399.21,125,Admitted
+P0901,Patient_0901,31,Female,Dermatology,Dr. Nair,01-07-2025,08-07-2025,Skin Allergy,14448.97,21,Discharged
+P0902,Patient_0902,24,Male,Dermatology,Dr. Nair,20-08-2025,24-08-2025,Asthma,36870.58,36,Discharged
+P0903,Patient_0903,26,Male,Pediatrics,Dr. Das,04-12-2025,18-12-2025,Migraine,49461.7,152,Discharged
+P0904,Patient_0904,53,Female,Dermatology,Dr. Nair,28-12-2025,03-01-2026,Migraine,49973.3,35,Discharged
+P0905,Patient_0905,12,Male,Cardiology,Dr. Rao,10-04-2025,24-04-2025,Migraine,19110.58,33,Discharged
+P0906,Patient_0906,84,Male,Neurology,Dr. Iyer,17-04-2025,27-04-2025,Fracture,35119.54,170,Discharged
+P0907,Patient_0907,28,Female,ENT,Dr. Gupta,28-02-2025,10-03-2025,Migraine,37148.73,143,Discharged
+P0908,Patient_0908,14,Female,General Medicine,Dr. Patel,01-10-2025,08-10-2025,Migraine,49682.12,143,Discharged
+P0909,Patient_0909,39,Female,ENT,Dr. Gupta,30-12-2025,11-01-2026,Fracture,34158.6,29,Discharged
+P0910,Patient_0910,21,Female,General Medicine,Dr. Patel,20-06-2025,23-06-2025,Fracture,1284.67,155,Discharged
+P0911,Patient_0911,72,Male,General Medicine,Dr. Singh,10-03-2025,14-03-2025,Migraine,28542.65,153,Discharged
+P0912,Patient_0912,81,Male,Neurology,Dr. Khan,26-05-2025,27-05-2025,Diabetes,44335.19,71,Discharged
+P0913,Patient_0913,2,Male,Pediatrics,Dr. Kumar,10-04-2025,22-04-2025,Viral Fever,10900.83,139,Discharged
+P0914,Patient_0914,81,Female,Dermatology,Dr. Thomas,05-06-2025,19-06-2025,Asthma,15212.1,10,Discharged
+P0915,Patient_0915,24,Female,Orthopedics,Dr. Shah,04-12-2025,12-12-2025,Ear Infection,46905.32,28,Discharged
+P0916,Patient_0916,28,Female,Cardiology,Dr. Mehta,01-10-2025,13-10-2025,Skin Allergy,20425.05,166,Discharged
+P0917,Patient_0917,42,Female,Orthopedics,Dr. Reddy,22-08-2025,25-08-2025,Diabetes,16119.9,28,Discharged
+P0918,Patient_0918,4,Male,Neurology,Dr. Iyer,28-04-2025,11-05-2025,Viral Fever,5689.37,102,Discharged
+P0919,Patient_0919,26,Male,Dermatology,Dr. Nair,24-11-2025,01-12-2025,Diabetes,18399.56,172,Discharged
+P0920,Patient_0920,78,Male,Pediatrics,Dr. Das,09-07-2025,16-07-2025,Asthma,49303.74,112,Discharged
+P0921,Patient_0921,67,Female,Cardiology,Dr. Rao,07-01-2025,,Skin Allergy,19245.82,152,Admitted
+P0922,Patient_0922,67,Male,Orthopedics,Dr. Reddy,28-08-2025,09-09-2025,Skin Allergy,46029.73,114,Discharged
+P0923,Patient_0923,48,Male,Neurology,Dr. Iyer,28-12-2025,31-12-2025,Hypertension,8755.97,29,Discharged
+P0924,Patient_0924,39,Male,Pediatrics,Dr. Kumar,19-03-2025,31-03-2025,Ear Infection,16723.49,78,Discharged
+P0925,Patient_0925,28,Male,ENT,Dr. Bose,20-11-2025,23-11-2025,Skin Allergy,49542.07,142,Discharged
+P0926,Patient_0926,82,Male,Orthopedics,Dr. Shah,13-10-2025,19-10-2025,Diabetes,3017.24,10,Discharged
+P0927,Patient_0927,2,Male,Orthopedics,Dr. Reddy,08-09-2025,,Diabetes,22911.34,105,Admitted
+P0928,Patient_0928,19,Female,Dermatology,Dr. Nair,19-12-2025,25-12-2025,Hypertension,35823.56,37,Discharged
+P0929,Patient_0929,8,Male,Dermatology,Dr. Thomas,09-02-2025,14-02-2025,Diabetes,15495.79,91,Discharged
+P0930,Patient_0930,54,Female,Orthopedics,Dr. Shah,30-08-2025,06-09-2025,Hypertension,15042.83,178,Discharged
+P0931,Patient_0931,8,Male,Neurology,Dr. Khan,29-10-2025,04-11-2025,Migraine,39006.52,42,Discharged
+P0932,Patient_0932,79,Female,Dermatology,Dr. Nair,07-08-2025,19-08-2025,Hypertension,44487.78,114,Discharged
+P0933,Patient_0933,77,Male,Pediatrics,Dr. Das,09-08-2025,18-08-2025,Viral Fever,4676.36,10,Discharged
+P0934,Patient_0934,57,Male,Orthopedics,Dr. Shah,01-05-2025,14-05-2025,Ear Infection,10070.29,117,Discharged
+P0935,Patient_0935,25,Male,Cardiology,Dr. Rao,14-07-2025,25-07-2025,Hypertension,36000.48,122,Discharged
+P0936,Patient_0936,56,Female,Pediatrics,Dr. Kumar,08-02-2025,13-02-2025,Ear Infection,38241,34,Discharged
+P0937,Patient_0937,87,Female,Pediatrics,Dr. Das,18-10-2025,31-10-2025,Ear Infection,43476.05,79,Discharged
+P0938,Patient_0938,12,Male,Cardiology,Dr. Mehta,27-02-2025,,Migraine,28676.9,110,Admitted
+P0939,Patient_0939,77,Male,Dermatology,Dr. Nair,28-08-2025,07-09-2025,Fracture,42499.87,176,Discharged
+P0940,Patient_0940,28,Female,Cardiology,Dr. Rao,10-05-2025,23-05-2025,Skin Allergy,8631.39,37,Discharged
+P0941,Patient_0941,23,Female,Pediatrics,Dr. Das,19-06-2025,01-07-2025,Ear Infection,34034.44,157,Discharged
+P0942,Patient_0942,54,Male,General Medicine,Dr. Singh,26-03-2025,08-04-2025,Fracture,34663.47,119,Discharged
+P0943,Patient_0943,67,Female,Orthopedics,Dr. Reddy,16-02-2025,23-02-2025,Skin Allergy,14348.46,90,Discharged
+P0944,Patient_0944,81,Female,Dermatology,Dr. Thomas,21-02-2025,04-03-2025,Ear Infection,28291.2,159,Discharged
+P0945,Patient_0945,20,Female,ENT,Dr. Bose,28-12-2025,10-01-2026,Ear Infection,44485.66,140,Discharged
+P0946,Patient_0946,90,Male,Dermatology,Dr. Thomas,07-02-2025,12-02-2025,Fracture,42900.31,149,Discharged
+P0947,Patient_0947,12,Female,ENT,Dr. Bose,14-03-2025,21-03-2025,Skin Allergy,38215.75,10,Discharged
+P0948,Patient_0948,54,Male,Neurology,Dr. Iyer,24-08-2025,04-09-2025,Viral Fever,47404.47,140,Discharged
+P0949,Patient_0949,86,Male,Cardiology,Dr. Rao,06-04-2025,20-04-2025,Diabetes,44140.95,80,Discharged
+P0950,Patient_0950,5,Male,General Medicine,Dr. Singh,02-04-2025,08-04-2025,Diabetes,6743.81,50,Discharged
+P0951,Patient_0951,51,Female,Dermatology,Dr. Nair,11-07-2025,19-07-2025,Viral Fever,27190.09,79,Discharged
+P0952,Patient_0952,54,Female,Dermatology,Dr. Thomas,14-04-2025,15-04-2025,Diabetes,49844.04,117,Discharged
+P0953,Patient_0953,7,Female,Dermatology,Dr. Nair,14-11-2025,,Viral Fever,20582.86,170,Admitted
+P0954,Patient_0954,30,Male,Pediatrics,Dr. Kumar,23-04-2025,05-05-2025,Diabetes,24594.18,150,Discharged
+P0955,Patient_0955,59,Male,General Medicine,Dr. Patel,18-04-2025,29-04-2025,Skin Allergy,33068.52,142,Discharged
+P0956,Patient_0956,62,Male,Orthopedics,Dr. Shah,24-12-2025,,Fracture,26098.03,108,Admitted
+P0957,Patient_0957,67,Female,Dermatology,Dr. Nair,23-07-2025,28-07-2025,Migraine,20587.7,51,Discharged
+P0958,Patient_0958,52,Female,Dermatology,Dr. Nair,29-09-2025,07-10-2025,Skin Allergy,8601.95,117,Discharged
+P0959,Patient_0959,55,Male,Pediatrics,Dr. Kumar,25-08-2025,04-09-2025,Fracture,22463.22,120,Discharged
+P0960,Patient_0960,81,Male,ENT,Dr. Gupta,25-01-2025,01-02-2025,Skin Allergy,4463.14,126,Discharged
+P0961,Patient_0961,68,Female,Orthopedics,Dr. Shah,25-11-2025,07-12-2025,Hypertension,14327.59,87,Discharged
+P0962,Patient_0962,12,Female,Neurology,Dr. Khan,17-08-2025,24-08-2025,Migraine,25669.71,132,Discharged
+P0963,Patient_0963,57,Male,Dermatology,Dr. Thomas,31-01-2025,02-02-2025,Skin Allergy,31552.05,33,Discharged
+P0964,Patient_0964,81,Male,Neurology,Dr. Iyer,16-01-2025,23-01-2025,Fracture,41844.58,106,Discharged
+P0965,Patient_0965,75,Female,General Medicine,Dr. Patel,17-08-2025,19-08-2025,Viral Fever,11411.68,107,Discharged
+P0966,Patient_0966,66,Male,Orthopedics,Dr. Shah,22-11-2025,,Diabetes,48542.46,61,Admitted
+P0967,Patient_0967,73,Male,General Medicine,Dr. Singh,02-03-2025,14-03-2025,Skin Allergy,33762.82,10,Discharged
+P0968,Patient_0968,65,Male,Neurology,Dr. Khan,10-01-2025,22-01-2025,Fracture,15082.86,35,Discharged
+P0969,Patient_0969,53,Male,Orthopedics,Dr. Shah,03-04-2025,,Viral Fever,9598.74,90,Admitted
+P0970,Patient_0970,21,Male,General Medicine,Dr. Patel,17-09-2025,21-09-2025,Viral Fever,17386.89,158,Discharged
+P0971,Patient_0971,56,Female,ENT,Dr. Bose,16-06-2025,20-06-2025,Viral Fever,48751.11,20,Discharged
+P0972,Patient_0972,89,Male,Pediatrics,Dr. Kumar,08-08-2025,16-08-2025,Diabetes,37108.38,128,Discharged
+P0973,Patient_0973,13,Male,Neurology,Dr. Khan,30-05-2025,13-06-2025,Diabetes,12869.44,125,Discharged
+P0974,Patient_0974,63,Male,Dermatology,Dr. Thomas,01-06-2025,04-06-2025,Migraine,13979.61,16,Discharged
+P0975,Patient_0975,40,Male,Pediatrics,Dr. Kumar,21-06-2025,,Hypertension,47250.95,125,Admitted
+P0976,Patient_0976,70,Female,Neurology,Dr. Iyer,21-07-2025,31-07-2025,Fracture,15763.43,27,Discharged
+P0977,Patient_0977,6,Male,Orthopedics,Dr. Shah,05-07-2025,14-07-2025,Diabetes,36560.45,92,Discharged
+P0978,Patient_0978,88,Female,Cardiology,Dr. Mehta,05-05-2025,15-05-2025,Viral Fever,32767.47,110,Discharged
+P0979,Patient_0979,76,Female,Cardiology,Dr. Rao,12-11-2025,26-11-2025,Fracture,28015.61,43,Discharged
+P0980,Patient_0980,33,Male,ENT,Dr. Gupta,19-05-2025,23-05-2025,Hypertension,32149.05,156,Discharged
+P0981,Patient_0981,10,Female,Cardiology,Dr. Mehta,08-05-2025,15-05-2025,Asthma,11723.34,47,Discharged
+P0982,Patient_0982,75,Male,ENT,Dr. Bose,17-07-2025,20-07-2025,Fracture,36357.12,170,Discharged
+P0983,Patient_0983,15,Female,ENT,Dr. Gupta,26-02-2025,28-02-2025,Fracture,20732.82,6,Discharged
+P0984,Patient_0984,42,Male,Pediatrics,Dr. Kumar,12-02-2025,22-02-2025,Hypertension,28828.05,5,Discharged
+P0985,Patient_0985,21,Female,Orthopedics,Dr. Shah,01-08-2025,05-08-2025,Skin Allergy,46665.66,152,Discharged
+P0986,Patient_0986,24,Female,Neurology,Dr. Iyer,09-05-2025,23-05-2025,Viral Fever,2561.38,99,Discharged
+P0987,Patient_0987,54,Female,ENT,Dr. Gupta,27-07-2025,04-08-2025,Ear Infection,13420.91,69,Discharged
+P0988,Patient_0988,29,Male,Cardiology,Dr. Rao,16-03-2025,19-03-2025,Diabetes,20343.67,46,Discharged
+P0989,Patient_0989,10,Male,Pediatrics,Dr. Das,12-10-2025,23-10-2025,Asthma,21055.44,46,Discharged
+P0990,Patient_0990,1,Female,Dermatology,Dr. Nair,15-10-2025,25-10-2025,Diabetes,19432.98,85,Discharged
+P0991,Patient_0991,9,Female,Dermatology,Dr. Thomas,19-08-2025,26-08-2025,Asthma,40989.19,77,Discharged
+P0992,Patient_0992,40,Male,Pediatrics,Dr. Das,22-02-2025,25-02-2025,Hypertension,11987.89,154,Discharged
+P0993,Patient_0993,73,Female,Neurology,Dr. Khan,23-07-2025,02-08-2025,Ear Infection,22170.18,11,Discharged
+P0994,Patient_0994,83,Female,General Medicine,Dr. Singh,29-09-2025,,Viral Fever,30005.16,66,Admitted
+P0995,Patient_0995,20,Female,General Medicine,Dr. Patel,10-06-2025,12-06-2025,Migraine,46706.03,156,Discharged
+P0996,Patient_0996,77,Female,Pediatrics,Dr. Kumar,06-02-2025,10-02-2025,Migraine,22374.44,180,Discharged
+P0997,Patient_0997,35,Male,Cardiology,Dr. Rao,27-02-2025,02-03-2025,Viral Fever,36999.96,46,Discharged
+P0998,Patient_0998,22,Female,General Medicine,Dr. Singh,07-07-2025,10-07-2025,Skin Allergy,4779.65,155,Discharged
+P0999,Patient_0999,34,Male,Pediatrics,Dr. Kumar,08-10-2025,19-10-2025,Fracture,3627.82,55,Discharged
+P1000,Patient_1000,41,Female,Pediatrics,Dr. Kumar,11-03-2025,16-03-2025,Diabetes,48766.81,168,Discharged
